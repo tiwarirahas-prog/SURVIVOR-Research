@@ -1,0 +1,16 @@
+{
+  "id": "factors_2022",
+  "kind": "factor_panel",
+  "hypothesis": "Individual features improve delayed returns beyond price and volatility",
+  "years": [
+    2022,
+    2025
+  ],
+  "seconds": 120,
+  "forecasts": [],
+  "prerequisites": {
+    "source": "FACTOR_FREEZE.md",
+    "sha256": "a0cdd0e4e313f045017f29156448064ed44389d89182d214503b663d332e6dff",
+    "admission": "Pinned settled funding, signed quote flow and completed Coinbase spot bars with 2-day lag"
+  }
+}

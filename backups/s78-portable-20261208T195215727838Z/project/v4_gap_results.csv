@@ -1,0 +1,5 @@
+gap_pct,loss_usd,close_dd_pct,daily_blocked,halted,exit_reason
+5.0,78.8052,0.7880517873983472,False,False,stop gap
+10.0,144.4213,1.444212503737785,True,False,loss guard at open
+30.0,406.8855,4.068855369095548,True,False,loss guard at open
+60.0,800.582,8.005819667132197,True,True,loss guard at open

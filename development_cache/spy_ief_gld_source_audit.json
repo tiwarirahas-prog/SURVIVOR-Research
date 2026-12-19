@@ -1,0 +1,74 @@
+﻿{
+  "provider": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?period1=1294012800&period2=1785542400&interval=1d&events=div%2Csplits",
+  "source_sha256": "258e5daa4dd9d03be89d82b59239d69ba1adadccbde7565154198d08792ddbff",
+  "source_bytes": 432270,
+  "cache": "development_cache\\gld_spy_ief_audit_prices_2011_2026.csv",
+  "cache_sha256": "c64df3a5e54f2e69aa1ccf318777a69f0c1b230f03744f50349bd5af1bc3f362",
+  "spy_ief_source": "carry_development_2011_2026.csv",
+  "spy_ief_sha256": "0a901b34b0a828f508fb87e776584aa59939562b0dc2ceda217878e32f6feea8",
+  "sessions": 3917,
+  "first": "2011-01-03",
+  "last": "2026-07-31",
+  "cash_events": {
+    "SPY": 62,
+    "IEF": 186,
+    "GLD": 0
+  },
+  "latest_cash": {
+    "SPY": [
+      [
+        "2025-12-19",
+        "1.993"
+      ],
+      [
+        "2026-03-20",
+        "1.797"
+      ],
+      [
+        "2026-06-18",
+        "1.904"
+      ]
+    ],
+    "IEF": [
+      [
+        "2026-05-01",
+        "0.312"
+      ],
+      [
+        "2026-06-01",
+        "0.317"
+      ],
+      [
+        "2026-07-01",
+        "0.311"
+      ]
+    ]
+  },
+  "gld_corporate_actions_in_sample": 0,
+  "reviewed": "2026-12-10",
+  "exclusive_cutoff": "2026-08-01",
+  "scope": "Price and corporate-action provenance only. No portfolio performance, conditional stress returns, correlations or model fitting was calculated.",
+  "source_notes": "The Yahoo GLD response supplied daily USD OHLC and reported no dividends, capital-gain events or splits in the sampled window. The saved cache retains quoted OHLC without Yahoo adjusted levels, current metadata, or data outside the requested date range. Exact match between the three dated session grids shows no relative gaps. A common source could miss the same session for all funds. Quoted opens are execution proxies, not archived fills or point-in-time revisions.",
+  "price_and_cash_checks": {
+    "SPY": "62 positive ex-date events. June 18, 2026 vendor cash amount USD 1.904; State Street U.S. distribution calendar confirms ex-date and July 31 payable date.",
+    "IEF": "186 positive ex-date events. Issuer July 1, 2026 amount USD 0.311059, payable July 7, reconciles with vendor at three decimals.",
+    "GLD": "Issuer describes a trust which generates no income and sells gold to pay expenses. No extra trust-fee deduction should be applied to an exercise using observed GLD market prices."
+  },
+  "vendor_adjustment_factor_check": {
+    "convention": "Compare successive adjusted/raw closing price factors with the vendor cash event relative to the previous raw close. Internal reconciliation, not independent vendor validation.",
+    "SPY_max_abs_bp": 0.008670592324122595,
+    "IEF_max_abs_bp": 0.01851491323590082
+  },
+  "issuer_sources": {
+    "SPY": "https://www.ssga.com/library-content/products/fund-data/etfs/us/distribution/SPDR_Dividend_Distribution_Schedule.pdf#page=3",
+    "IEF": "https://www.ishares.com/us/products/239456/ishares-710-year-treasury-bond-etf",
+    "GLD": "https://www.spdrgoldshares.com/usa/gld/",
+    "GLD_income": "https://www.ssga.com/library-content/products/fund-docs/etfs/us/information-schedules/spdr-etf-listing.pdf#page=8"
+  },
+  "evidence": [
+    "https://doi.org/10.1111/j.1540-6288.2010.00244.x",
+    "https://www.bis.org/publications/correlation-equity-and-bond-returns",
+    "https://www.elibrary.imf.org/abstract/journals/068/2026/007/article-A001-en.xml"
+  ],
+  "decision": "Defer the inflation-stress experiment. Gold has a defensible role as a possible static diversifier and stocks and bonds can share inflation losses. Published evidence for equity crashes does not establish protection when inflation pushes real yields higher, and no adequately separated set of point-in-time inflation-stress episodes has been established for this sample. A later risk-only study would need independently motivated stress episodes across regimes, one fixed allocation comparison at matched gross, a fixed gold-inclusive passive comparator for any timing claim, and Treasury bills. A research-only downside result would carry no deployment eligibility."
+}

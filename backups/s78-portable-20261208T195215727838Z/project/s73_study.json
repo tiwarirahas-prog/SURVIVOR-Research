@@ -1,0 +1,5 @@
+{
+  "study": "s73_volatility",
+  "hypothesis": "S73 fixed low realized volatility selection hypothesis",
+  "max_seconds": 60
+}

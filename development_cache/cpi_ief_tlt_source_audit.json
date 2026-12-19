@@ -1,0 +1,184 @@
+﻿{
+  "reviewed": "2026-12-10",
+  "exclusive_development_ceiling": "2026-08-01",
+  "status": "research lead, deferred; no test preregistered",
+  "purpose": "Source and chronology checks only; no performance or strategy calculation. BLS document embargo time is the availability marker and does not certify first machine receipt. Yahoo response hashes describe the retrieved payloads; pricing rows and event amounts below are normalized excerpts.",
+  "release_rows": [
+    {
+      "day": "2022-06-10",
+      "month": "2022-05",
+      "release_utc": "2022-06-10T12:30:00Z",
+      "document": "USDL-22-1113",
+      "headline_mom_pct": 1,
+      "core_mom_pct": 0.6,
+      "bls_url": "https://www.bls.gov/news.release/archives/cpi_06102022.htm",
+      "reissue_note": null
+    },
+    {
+      "day": "2023-03-14",
+      "month": "2023-02",
+      "release_utc": "2023-03-14T12:30:00Z",
+      "document": "USDL-23-0484",
+      "headline_mom_pct": 0.4,
+      "core_mom_pct": 0.5,
+      "bls_url": "https://www.bls.gov/news.release/archives/cpi_03142023.htm",
+      "reissue_note": null
+    },
+    {
+      "day": "2024-06-12",
+      "month": "2024-05",
+      "release_utc": "2024-06-12T12:30:00Z",
+      "document": "USDL-24-1123",
+      "headline_mom_pct": 0,
+      "core_mom_pct": 0.2,
+      "bls_url": "https://www.bls.gov/news.release/archives/cpi_06122024.htm",
+      "reissue_note": "Reissued same day to correct CPI-W text; sampled headline and core are CPI-U. Exact reissue time not verified."
+    },
+    {
+      "day": "2026-07-14",
+      "month": "2026-06",
+      "release_utc": "2026-07-14T12:30:00Z",
+      "document": "USDL-26-1191",
+      "headline_mom_pct": -0.4,
+      "core_mom_pct": 0,
+      "bls_url": "https://www.bls.gov/news.release/archives/cpi_07142026.htm",
+      "reissue_note": null
+    }
+  ],
+  "market_rows": [
+    {
+      "symbol": "IEF",
+      "session": "2022-06-13",
+      "previous": "2022-06-10",
+      "open": 99.66000366210938,
+      "close": 98.94000244140625,
+      "dividends": {
+        "2022-06-01": 0.129
+      },
+      "splits": 0,
+      "rows": 10,
+      "sha256": "6451a26f1ee7853d9b2504bc1e6741fbbe46f06db0e020353bbf8519d3a4e057",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?period1=1654041600&period2=1655251200&interval=1d&events=div%2Csplits"
+    },
+    {
+      "symbol": "TLT",
+      "session": "2022-06-13",
+      "previous": "2022-06-10",
+      "open": 111.48999786376953,
+      "close": 110.19999694824219,
+      "dividends": {
+        "2022-06-01": 0.207
+      },
+      "splits": 0,
+      "rows": 10,
+      "sha256": "f17846ffc538f4e861d5a2bea1fd8c3e2bf06858bae71435517ca929b6f03a98",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?period1=1654041600&period2=1655251200&interval=1d&events=div%2Csplits"
+    },
+    {
+      "symbol": "IEF",
+      "session": "2023-03-15",
+      "previous": "2023-03-14",
+      "open": 99.26000213623047,
+      "close": 98.98999786376953,
+      "dividends": {
+        "2023-03-01": 0.196
+      },
+      "splits": 0,
+      "rows": 12,
+      "sha256": "6ca7d9c41ef3ff204f72968a39199166693b79dcc03d0c314c452b6c7e2c4e24",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?period1=1677628800&period2=1679011200&interval=1d&events=div%2Csplits"
+    },
+    {
+      "symbol": "TLT",
+      "session": "2023-03-15",
+      "previous": "2023-03-14",
+      "open": 106.77999877929688,
+      "close": 106.0999984741211,
+      "dividends": {
+        "2023-03-01": 0.25
+      },
+      "splits": 0,
+      "rows": 12,
+      "sha256": "80171c33c1a4a0403a8b5ab7ead8eb6a6fa3632df7c1135577cdeaf924ae7355",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?period1=1677628800&period2=1679011200&interval=1d&events=div%2Csplits"
+    },
+    {
+      "symbol": "IEF",
+      "session": "2024-06-13",
+      "previous": "2024-06-12",
+      "open": 94.18000030517578,
+      "close": 94.37999725341797,
+      "dividends": {
+        "2024-06-03": 0.276
+      },
+      "splits": 0,
+      "rows": 10,
+      "sha256": "c7101cf52bd5c4724b65054fee269dc174f34914067e9ea8e1cf904973c979ca",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?period1=1717372800&period2=1718409600&interval=1d&events=div%2Csplits"
+    },
+    {
+      "symbol": "TLT",
+      "session": "2024-06-13",
+      "previous": "2024-06-12",
+      "open": 93.22000122070312,
+      "close": 93.87999725341797,
+      "dividends": {
+        "2024-06-03": 0.308
+      },
+      "splits": 0,
+      "rows": 10,
+      "sha256": "8d8a600846d2c3b1eacecc6b92f66b342255d053d29346f9f85e0708650bc104",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?period1=1717372800&period2=1718409600&interval=1d&events=div%2Csplits"
+    },
+    {
+      "symbol": "IEF",
+      "session": "2026-07-15",
+      "previous": "2026-07-14",
+      "open": 93.63999938964844,
+      "close": 93.77999877929688,
+      "dividends": {
+        "2026-07-01": 0.311
+      },
+      "splits": 0,
+      "rows": 11,
+      "sha256": "c8b1817200ea1b31934fe2a924153645e11b14ed75c926cdae335657140acb4f",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?period1=1782864000&period2=1784246400&interval=1d&events=div%2Csplits"
+    },
+    {
+      "symbol": "TLT",
+      "session": "2026-07-15",
+      "previous": "2026-07-14",
+      "open": 84.08000183105469,
+      "close": 84.23999786376953,
+      "dividends": {
+        "2026-07-01": 0.318
+      },
+      "splits": 0,
+      "rows": 11,
+      "sha256": "ae684cd4e0b21af635ecf0391fb0c87e7b203e26d34fa651ba7490b672d998f7",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?period1=1782864000&period2=1784246400&interval=1d&events=div%2Csplits"
+    }
+  ],
+  "issuer_distributions": [
+    {
+      "symbol": "IEF",
+      "ex_date": "2026-07-01",
+      "payable_date": "2026-07-07",
+      "cash_per_share": 0.311059,
+      "source": "https://www.ishares.com/us/products/239456/ishares-710-year-treasury-bond-etf"
+    },
+    {
+      "symbol": "TLT",
+      "ex_date": "2026-07-01",
+      "payable_date": "2026-07-07",
+      "cash_per_share": 0.31803,
+      "source": "https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf"
+    }
+  ],
+  "validation": "Four IEF open/close pairs and four IEF cash amounts duplicate the previously frozen local Yahoo-source carry cache. July actions additionally reconcile with issuer at Yahoo's three-decimal precision. All eight cash actions predate the corresponding prospective entry; no splits or ex-dates on joined sessions. Public prices are retrospective daily quote fields without executable intraday fills or first-receipt vintages.",
+  "research_sources": [
+    "https://www.federalreserve.gov/econres/feds/files/2025056pap.pdf#page=50",
+    "https://doi.org/10.1111/0022-1082.00172"
+  ],
+  "decision": "CPI-U realizations alone do not identify surprises. The published event study uses advance consensus and a baseline before the release. No independent post-next-session, after-cost IEF/TLT alpha was verified. Require an auditable as-known surprises/forecast series or separately motivated slow-state signal, a full issuer-reconciled IEF/TLT calendar and net delayed incremental evidence against a static duration-aware mix and bills before reconsideration."
+}

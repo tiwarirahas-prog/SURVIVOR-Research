@@ -1,0 +1,587 @@
+{
+ "2001-2019": {
+  "rotation/0/1": {
+   "cagr": 4.862826804884146,
+   "net": 146.4958754926767,
+   "dd_pct": 54.53034880991503,
+   "mean_exposure_pct": 91.63004812722328,
+   "one_way_notional_per_year": 8.421052631578947
+  },
+  "rotation/0/0.03": {
+   "cagr": 0.19197531485033448,
+   "net": 3.7112430918435857,
+   "dd_pct": 2.054555817062609,
+   "mean_exposure_pct": 2.7499479284968014,
+   "one_way_notional_per_year": 0.2623863233796216
+  },
+  "rotation/0.001/1": {
+   "cagr": 3.983478842396515,
+   "net": 110.04991810420393,
+   "dd_pct": 54.53034880991503,
+   "mean_exposure_pct": 91.63004812722328,
+   "one_way_notional_per_year": 8.412850307587144
+  },
+  "rotation/0.001/0.03": {
+   "cagr": 0.16568975247401863,
+   "net": 3.1954937923629023,
+   "dd_pct": 2.0557216578595328,
+   "mean_exposure_pct": 2.7499479284968014,
+   "one_way_notional_per_year": 0.2623789408228601
+  },
+  "rotation/0.005/1": {
+   "cagr": 0.5391768191891799,
+   "net": 10.756998000768148,
+   "dd_pct": 55.2614930021559,
+   "mean_exposure_pct": 91.63004812722328,
+   "one_way_notional_per_year": 8.38020424194817
+  },
+  "rotation/0.005/0.03": {
+   "cagr": 0.060616305323124564,
+   "net": 1.1580145509525908,
+   "dd_pct": 2.063554995289063,
+   "mean_exposure_pct": 2.7499479284968014,
+   "one_way_notional_per_year": 0.26234941520503113
+  },
+  "equal/0/1": {
+   "cagr": 7.78035183372614,
+   "net": 315.19521728906057,
+   "dd_pct": 53.478155747914734,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.38654125722695076
+  },
+  "equal/0/0.03": {
+   "cagr": 0.25672972770700575,
+   "net": 4.992227810766803,
+   "dd_pct": 2.134580507175432,
+   "mean_exposure_pct": 3.007273803216448,
+   "one_way_notional_per_year": 0.017066755445787053
+  },
+  "equal/0.001/1": {
+   "cagr": 7.738698342623529,
+   "net": 312.15707666361607,
+   "dd_pct": 53.50777753489422,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.3864845042476573
+  },
+  "equal/0.001/0.03": {
+   "cagr": 0.25501867733261907,
+   "net": 4.9581875164056655,
+   "dd_pct": 2.1377057769113805,
+   "mean_exposure_pct": 3.007273803216448,
+   "one_way_notional_per_year": 0.017066774332362197
+  },
+  "equal/0.005/1": {
+   "cagr": 7.572244942383488,
+   "net": 300.2251808459923,
+   "dd_pct": 53.62611535289341,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.3862588864356202
+  },
+  "equal/0.005/0.03": {
+   "cagr": 0.24817461002739627,
+   "net": 4.822133532260153,
+   "dd_pct": 2.15020488986859,
+   "mean_exposure_pct": 3.007273803216448,
+   "one_way_notional_per_year": 0.017066850058393417
+  },
+  "SPY/0/1": {
+   "cagr": 6.831892379764715,
+   "net": 251.00839733545993,
+   "dd_pct": 55.18944583566161,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.10526315789473684
+  },
+  "SPY/0/0.03": {
+   "cagr": 0.23191168329599332,
+   "net": 4.499510877402679,
+   "dd_pct": 2.2418209401782074,
+   "mean_exposure_pct": 3.0079382259072656,
+   "one_way_notional_per_year": 0.014826373146012109
+  },
+  "SPY/0.001/1": {
+   "cagr": 6.820647505506527,
+   "net": 250.30708185626818,
+   "dd_pct": 55.18944583566161,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.10521057889478942
+  },
+  "SPY/0.001/0.03": {
+   "cagr": 0.23042561089861024,
+   "net": 4.470077244930781,
+   "dd_pct": 2.244460732854492,
+   "mean_exposure_pct": 3.0079382259072656,
+   "one_way_notional_per_year": 0.01482639160889696
+  },
+  "SPY/0.005/1": {
+   "cagr": 6.775679393729894,
+   "net": 247.51577646645035,
+   "dd_pct": 55.18944583566161,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.10500130924325739
+  },
+  "SPY/0.005/0.03": {
+   "cagr": 0.22448138772712678,
+   "net": 4.352422550602375,
+   "dd_pct": 2.255018118170826,
+   "mean_exposure_pct": 3.007938225907265,
+   "one_way_notional_per_year": 0.01482646569811695
+  },
+  "signal_matched_SPY/0/1": {
+   "cagr": 5.0141154519388165,
+   "net": 153.34124089221922,
+   "dd_pct": 50.76008057561897,
+   "mean_exposure_pct": 91.63004812722328,
+   "one_way_notional_per_year": 0.42105263157894735
+  },
+  "signal_matched_SPY/0/0.03": {
+   "cagr": 0.17418713192900448,
+   "net": 3.361954592202543,
+   "dd_pct": 1.9387871039536986,
+   "mean_exposure_pct": 2.752762703562521,
+   "one_way_notional_per_year": 0.022381806152698174
+  },
+  "signal_matched_SPY/0.001/1": {
+   "cagr": 4.969908274966328,
+   "net": 151.32259563931137,
+   "dd_pct": 50.760080575618986,
+   "mean_exposure_pct": 91.63004812722328,
+   "one_way_notional_per_year": 0.4208423155791577
+  },
+  "signal_matched_SPY/0.001/0.03": {
+   "cagr": 0.17194507194924213,
+   "net": 3.318008705236819,
+   "dd_pct": 1.9404433238386254,
+   "mean_exposure_pct": 2.752762703562521,
+   "one_way_notional_per_year": 0.02238167169698956
+  },
+  "signal_matched_SPY/0.005/1": {
+   "cagr": 4.793263820149285,
+   "net": 143.40750761392235,
+   "dd_pct": 50.760080575618986,
+   "mean_exposure_pct": 91.63004812722328,
+   "one_way_notional_per_year": 0.42000523697302955
+  },
+  "signal_matched_SPY/0.005/0.03": {
+   "cagr": 0.16297721706139967,
+   "net": 3.142409635925447,
+   "dd_pct": 1.9470672720024673,
+   "mean_exposure_pct": 2.752762703562521,
+   "one_way_notional_per_year": 0.022381134166089202
+  },
+  "bill": {
+   "cagr": 1.4074192720785028,
+   "net": 30.414199084873683,
+   "dd_pct": 0.0,
+   "mean_exposure_pct": 0,
+   "one_way_notional_per_year": 0.0
+  },
+  "cash": {
+   "cagr": 0.0,
+   "net": 0,
+   "dd_pct": 0,
+   "mean_exposure_pct": 0,
+   "one_way_notional_per_year": 0.0
+  },
+  "shadow": {
+   "cagr": -0.03363361402795029,
+   "net": -0.6371079621447118,
+   "dd_pct": 1.9557499280308477,
+   "mean_exposure_pct": 1.0943252419106213,
+   "one_way_notional_per_year": 0.1297724011874799,
+   "closes": 41,
+   "stops": 23,
+   "review": "2008-09-04",
+   "halt": false
+  }
+ },
+ "2001-2009": {
+  "rotation/0/1": {
+   "cagr": 2.604377404924163,
+   "net": 26.03553379290431,
+   "dd_pct": 54.53034880991503,
+   "mean_exposure_pct": 82.32434821034026,
+   "one_way_notional_per_year": 7.111111111111111
+  },
+  "rotation/0/0.03": {
+   "cagr": 0.13266122059185648,
+   "net": 1.2003062757252492,
+   "dd_pct": 2.054555817062609,
+   "mean_exposure_pct": 2.464869128642899,
+   "one_way_notional_per_year": 0.22309833605331722
+  },
+  "rotation/0.001/1": {
+   "cagr": 1.877334140833109,
+   "net": 18.221958294198593,
+   "dd_pct": 54.53034880991503,
+   "mean_exposure_pct": 82.32434821034026,
+   "one_way_notional_per_year": 7.104451104451101
+  },
+  "rotation/0.001/0.03": {
+   "cagr": 0.11032427683850266,
+   "net": 0.9973115103852237,
+   "dd_pct": 2.0557216578595328,
+   "mean_exposure_pct": 2.464869128642899,
+   "one_way_notional_per_year": 0.22309239806282288
+  },
+  "rotation/0.005/1": {
+   "cagr": -0.9797133562590488,
+   "net": -8.479662557433299,
+   "dd_pct": 54.53034880991502,
+   "mean_exposure_pct": 82.32434821034026,
+   "one_way_notional_per_year": 7.077943615257048
+  },
+  "rotation/0.005/0.03": {
+   "cagr": 0.021026209680696795,
+   "net": 0.18939512177269524,
+   "dd_pct": 2.0603845397553,
+   "mean_exposure_pct": 2.464869128642899,
+   "one_way_notional_per_year": 0.2230686498768503
+  },
+  "equal/0/1": {
+   "cagr": 2.633207066302279,
+   "net": 26.354612131749988,
+   "dd_pct": 53.478155747914734,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.5460340044174816
+  },
+  "equal/0/0.03": {
+   "cagr": 0.11702745368180612,
+   "net": 1.0581909227884934,
+   "dd_pct": 2.134580507175432,
+   "mean_exposure_pct": 3.0001699982989067,
+   "one_way_notional_per_year": 0.02184130569562407
+  },
+  "equal/0.001/1": {
+   "cagr": 2.577181687342911,
+   "net": 25.735196167982455,
+   "dd_pct": 53.50777753489422,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.5459122816174861
+  },
+  "equal/0.001/0.03": {
+   "cagr": 0.11484078721819557,
+   "net": 1.0383276555744114,
+   "dd_pct": 2.1377057769113805,
+   "mean_exposure_pct": 3.0001699982989067,
+   "one_way_notional_per_year": 0.021841228409060262
+  },
+  "equal/0.005/1": {
+   "cagr": 2.3533957187173327,
+   "net": 23.287855989176798,
+   "dd_pct": 53.62611535289341,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.5454280495542597
+  },
+  "equal/0.005/0.03": {
+   "cagr": 0.10609452401935116,
+   "net": 0.9589129407672647,
+   "dd_pct": 2.15020488986859,
+   "mean_exposure_pct": 3.0001699982989067,
+   "one_way_notional_per_year": 0.0218409194866258
+  },
+  "SPY/0/1": {
+   "cagr": -0.05522904745871582,
+   "net": -0.49596475187392297,
+   "dd_pct": 55.18944583566161,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.2222222222222222
+  },
+  "SPY/0/0.03": {
+   "cagr": 0.039041757996916004,
+   "net": 0.35192505533916396,
+   "dd_pct": 2.2418209401782074,
+   "mean_exposure_pct": 3.000464581426574,
+   "one_way_notional_per_year": 0.019178158254742943
+  },
+  "SPY/0.001/1": {
+   "cagr": -0.07743653637162229,
+   "net": -0.6947740131089453,
+   "dd_pct": 55.18944583566161,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.2221112221112221
+  },
+  "SPY/0.001/0.03": {
+   "cagr": 0.03712320955910897,
+   "net": 0.3346054437890267,
+   "dd_pct": 2.244460732854492,
+   "mean_exposure_pct": 3.000464581426574,
+   "one_way_notional_per_year": 0.019178068290782155
+  },
+  "SPY/0.005/1": {
+   "cagr": -0.1662180459026219,
+   "net": -1.486054654840363,
+   "dd_pct": 55.18944583566161,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.2216694306246545
+  },
+  "SPY/0.005/0.03": {
+   "cagr": 0.02944933840320907,
+   "net": 0.26535647513421523,
+   "dd_pct": 2.255018118170826,
+   "mean_exposure_pct": 3.000464581426574,
+   "one_way_notional_per_year": 0.0191777087195487
+  },
+  "signal_matched_SPY/0/1": {
+   "cagr": -3.6114486097636678,
+   "net": -28.182698890102188,
+   "dd_pct": 50.76008057561897,
+   "mean_exposure_pct": 82.32434821034026,
+   "one_way_notional_per_year": 0.8888888888888888
+  },
+  "signal_matched_SPY/0/0.03": {
+   "cagr": -0.0825477764441307,
+   "net": -0.7404816183395169,
+   "dd_pct": 1.9387871039536986,
+   "mean_exposure_pct": 2.461585296722405,
+   "one_way_notional_per_year": 0.03512851682441352
+  },
+  "signal_matched_SPY/0.001/1": {
+   "cagr": -3.6970892824973345,
+   "net": -28.754945451505222,
+   "dd_pct": 50.760080575618986,
+   "mean_exposure_pct": 82.32434821034026,
+   "one_way_notional_per_year": 0.8884448884448884
+  },
+  "signal_matched_SPY/0.001/0.03": {
+   "cagr": -0.08605766505227486,
+   "net": -0.7718582003736429,
+   "dd_pct": 1.9404433238386254,
+   "mean_exposure_pct": 2.461585296722405,
+   "one_way_notional_per_year": 0.035128104032310974
+  },
+  "signal_matched_SPY/0.005/1": {
+   "cagr": -4.038895148757204,
+   "net": -30.99871854596379,
+   "dd_pct": 50.760080575618986,
+   "mean_exposure_pct": 82.32434821034026,
+   "one_way_notional_per_year": 0.886677722498618
+  },
+  "signal_matched_SPY/0.005/0.03": {
+   "cagr": -0.1000959538508428,
+   "net": -0.8972650842335672,
+   "dd_pct": 1.9470672720024673,
+   "mean_exposure_pct": 2.461585296722405,
+   "one_way_notional_per_year": 0.035126453263045664
+  },
+  "bill": {
+   "cagr": 2.41061291050757,
+   "net": 23.90952380477811,
+   "dd_pct": 0.0,
+   "mean_exposure_pct": 0,
+   "one_way_notional_per_year": 0.0
+  },
+  "cash": {
+   "cagr": 0.0,
+   "net": 0,
+   "dd_pct": 0,
+   "mean_exposure_pct": 0,
+   "one_way_notional_per_year": 0.0
+  },
+  "shadow": {
+   "cagr": -0.07099102905153698,
+   "net": -0.6371079621447118,
+   "dd_pct": 1.9557499280308477,
+   "mean_exposure_pct": 2.3109944017193365,
+   "one_way_notional_per_year": 0.27396395806245755,
+   "closes": 41,
+   "stops": 23,
+   "review": "2008-09-04",
+   "halt": false
+  }
+ },
+ "2010-2019": {
+  "rotation/0/1": {
+   "cagr": 6.8404508406079145,
+   "net": 93.80149356707417,
+   "dd_pct": 29.264445396039875,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 9.8
+  },
+  "rotation/0/0.03": {
+   "cagr": 0.24250115843353903,
+   "net": 2.451646506652261,
+   "dd_pct": 0.9682875902508825,
+   "mean_exposure_pct": 3.0063602194623744,
+   "one_way_notional_per_year": 0.3037176230868171
+  },
+  "rotation/0.001/1": {
+   "cagr": 5.79852783662822,
+   "net": 75.7099059485997,
+   "dd_pct": 29.405775175468385,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 9.790309690309686
+  },
+  "rotation/0.001/0.03": {
+   "cagr": 0.2120603588849468,
+   "net": 2.1409547679458463,
+   "dd_pct": 0.9754309151693175,
+   "mean_exposure_pct": 3.0063602194623744,
+   "one_way_notional_per_year": 0.30370884524241665
+  },
+  "rotation/0.005/1": {
+   "cagr": 1.7314196379463187,
+   "net": 18.727425379635186,
+   "dd_pct": 32.8178900257436,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 9.751741293532348
+  },
+  "rotation/0.005/0.03": {
+   "cagr": 0.09038940589400912,
+   "net": 0.9075795451302993,
+   "dd_pct": 1.070741977952172,
+   "mean_exposure_pct": 3.0063602194623744,
+   "one_way_notional_per_year": 0.30367373927480246
+  },
+  "equal/0/1": {
+   "cagr": 12.524921665775723,
+   "net": 225.45218585359015,
+   "dd_pct": 18.512077182019592,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.44099804763599393
+  },
+  "equal/0/0.03": {
+   "cagr": 0.37968250610700416,
+   "net": 3.8623577225548322,
+   "dd_pct": 0.5960432248514724,
+   "mean_exposure_pct": 3.01366327480961,
+   "one_way_notional_per_year": 0.018724488441603758
+  },
+  "equal/0.001/1": {
+   "cagr": 12.475308788741323,
+   "net": 224.0200923614554,
+   "dd_pct": 18.520920242096295,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.4409000895637602
+  },
+  "equal/0.001/0.03": {
+   "cagr": 0.37780295389644447,
+   "net": 3.842911727985099,
+   "dd_pct": 0.596532709809916,
+   "mean_exposure_pct": 3.01366327480961,
+   "one_way_notional_per_year": 0.018724502478955386
+  },
+  "equal/0.005/1": {
+   "cagr": 12.27706412623133,
+   "net": 218.35412370040564,
+   "dd_pct": 18.556279369798133,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.44051050041976064
+  },
+  "equal/0.005/0.03": {
+   "cagr": 0.370284864860726,
+   "net": 3.765161751600532,
+   "dd_pct": 0.5984904227193,
+   "mean_exposure_pct": 3.01366327480961,
+   "one_way_notional_per_year": 0.01872455882193244
+  },
+  "SPY/0/1": {
+   "cagr": 13.340923803367954,
+   "net": 249.8384024076544,
+   "dd_pct": 19.348919790048924,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.2
+  },
+  "SPY/0/0.03": {
+   "cagr": 0.4032744735238847,
+   "net": 4.10672096765321,
+   "dd_pct": 0.5985561201898748,
+   "mean_exposure_pct": 3.0146603473141824,
+   "one_way_notional_per_year": 0.016885257201073513
+  },
+  "SPY/0.001/1": {
+   "cagr": 13.318257877720097,
+   "net": 249.1394245806661,
+   "dd_pct": 19.348919790048924,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.19990009990009988
+  },
+  "SPY/0.001/0.03": {
+   "cagr": 0.4015791402038227,
+   "net": 4.089143634278214,
+   "dd_pct": 0.5991627323048365,
+   "mean_exposure_pct": 3.0146603473141824,
+   "one_way_notional_per_year": 0.016885281634272616
+  },
+  "SPY/0.005/1": {
+   "cagr": 13.227638587563263,
+   "net": 246.35742327922006,
+   "dd_pct": 19.348919790048924,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.19950248756218905
+  },
+  "SPY/0.005/0.03": {
+   "cagr": 0.3947978426839249,
+   "net": 4.018861377877547,
+   "dd_pct": 0.6015888845500306,
+   "mean_exposure_pct": 3.0146603473141824,
+   "one_way_notional_per_year": 0.016885379615533613
+  },
+  "signal_matched_SPY/0/1": {
+   "cagr": 13.340923803367954,
+   "net": 249.83840240765437,
+   "dd_pct": 19.348919790048924,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.2
+  },
+  "signal_matched_SPY/0/0.03": {
+   "cagr": 0.4032744735238847,
+   "net": 4.10672096765321,
+   "dd_pct": 0.5985561201898748,
+   "mean_exposure_pct": 3.0146603473141824,
+   "one_way_notional_per_year": 0.016885257201073513
+  },
+  "signal_matched_SPY/0.001/1": {
+   "cagr": 13.318257877720097,
+   "net": 249.13942458066592,
+   "dd_pct": 19.348919790048914,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.19990009990009988
+  },
+  "signal_matched_SPY/0.001/0.03": {
+   "cagr": 0.4015791402038227,
+   "net": 4.089143634278214,
+   "dd_pct": 0.5991627323048365,
+   "mean_exposure_pct": 3.0146603473141824,
+   "one_way_notional_per_year": 0.016885281634272616
+  },
+  "signal_matched_SPY/0.005/1": {
+   "cagr": 13.227638587563263,
+   "net": 246.35742327922023,
+   "dd_pct": 19.348919790048924,
+   "mean_exposure_pct": 100.0,
+   "one_way_notional_per_year": 0.19950248756218905
+  },
+  "signal_matched_SPY/0.005/0.03": {
+   "cagr": 0.3947978426839249,
+   "net": 4.018861377877547,
+   "dd_pct": 0.6015888845500306,
+   "mean_exposure_pct": 3.0146603473141824,
+   "one_way_notional_per_year": 0.016885379615533613
+  },
+  "bill": {
+   "cagr": 0.5129499034289831,
+   "net": 5.249536177980785,
+   "dd_pct": 0.0,
+   "mean_exposure_pct": 0,
+   "one_way_notional_per_year": 0.0
+  },
+  "cash": {
+   "cagr": 0.0,
+   "net": 0,
+   "dd_pct": 0,
+   "mean_exposure_pct": 0,
+   "one_way_notional_per_year": 0.0
+  },
+  "shadow": {
+   "cagr": -0.10603496635582799,
+   "net": -1.0553044070449324,
+   "dd_pct": 2.1610830900549938,
+   "mean_exposure_pct": 1.028714690510399,
+   "one_way_notional_per_year": 0.17985306717050983,
+   "closes": 30,
+   "stops": 14,
+   "review": "2014-03-03",
+   "halt": false
+  }
+ }
+}

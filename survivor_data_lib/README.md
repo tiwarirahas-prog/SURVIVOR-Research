@@ -1,0 +1,5 @@
+# Bounded free-data audit
+
+Use Python 3.15 with `-B -X utf8 -m survivor_data_lib.crypto_vision --download` from the project root. This command only accepts the registered 2024-01-15 BTCUSDT and ETHUSDT sample. It stores a derived audit and feature cache plus provenance under `development_cache`, refuses to replace that cache, and does not retain raw ticks. Binance can replace archive files. A future reconstruction should match the recorded hashes or account for changes explicitly.
+
+Intervals are half-open UTC windows. Bar close is a mathematical feature cutoff. A historical decision also requires a verified data-receipt delay, and fills require a later price on the execution venue. The final bar closes the following UTC midnight. Elapsed time between trades and empty bars are diagnostics, not evidence of dropped trades. ID discontinuities are separate diagnostics. The project boundary comes from the existing development updater. Other data sources and existing adapters are listed in [the catalogue](../DATA_CATALOG.md).

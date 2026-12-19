@@ -1,0 +1,239 @@
+{
+  "spec_sha256": "91a978327ac5b17fa508a94e8181c5ebb388b678580e8b966b23920e07a18958",
+  "erratum_sha256": "ec76988ff9a3afc097d64725a7111d8ea0a96e039013a1389cf526dfd49bf296",
+  "code_sha256": "77cc5fd7daf4ada000873a2a9869652693ea9d67e9d52ba0233fa122c152cb44",
+  "input_sha256": {
+    "development_cache/dol_claims_original_print_audit_v3.csv": "8e5cd403a3bd02a50b178991ec2cef5e91e120ed68f0144808aee4bda83b60fa",
+    "development_cache/dol_claims_archive_calendar_2019warmup_2026-07.csv": "3dd1bf707973a1b3a30597252b64c3b867e341c4293fe15be4d02f71753e5d47",
+    "carry_development_2011_2026.csv": "0a901b34b0a828f508fb87e776584aa59939562b0dc2ceda217878e32f6feea8",
+    "development_cache/DGS1MO_2019-12-31_2026-08-01.csv": "2b041e98449fb01aafab84f657748707267958043f6577fc82cd221244dc05c4"
+  },
+  "evaluation": [
+    "2022-01-01",
+    "2026-07-31"
+  ],
+  "indexed_study_releases": 337,
+  "development_decisions": 78,
+  "evaluation_decisions": 54,
+  "target_changes": 25,
+  "initial_ief_target": 0,
+  "completed_ief_round_trips": 13,
+  "mean_holding_days": 65.76923076923077,
+  "time_targeted_ief": 0.511655708308428,
+  "calibration_ief_days": {
+    "2020": 98,
+    "2021": 84
+  },
+  "fixed_passive_weight": 0.24897400820793433,
+  "primary": 0.007593831861289813,
+  "uncertainty": {
+    "lower_one_sided_95": -0.027986546319247425,
+    "blocks_in_months": 3,
+    "seed": 20261218,
+    "draws": 10000
+  },
+  "research_advancement": false,
+  "cases": {
+    "0bp_5sessions": {
+      "strategy": {
+        "cagr": 0.06377095058025217,
+        "max_drawdown": 0.058720231839906156,
+        "annual_turnover": 5.66103371445182,
+        "average_weight": 0.5107677305491257,
+        "fees_on_initial_nav": 0.0
+      },
+      "bills": {
+        "cagr": 0.041225258410511056,
+        "max_drawdown": 0.0,
+        "annual_turnover": 0.0,
+        "average_weight": 0.0,
+        "fees_on_initial_nav": 0.0
+      },
+      "passive": {
+        "cagr": 0.027745896942521497,
+        "max_drawdown": 0.03997619188282664,
+        "annual_turnover": 0.14938764936595586,
+        "average_weight": 0.24784067647565539,
+        "fees_on_initial_nav": 0.0
+      },
+      "bills_excess": 0.022545692169741116,
+      "passive_excess": 0.036025053637730675,
+      "strategy_cost_drag": 0.0,
+      "passive_cost_drag": 0.0
+    },
+    "10bp_5sessions": {
+      "strategy": {
+        "cagr": 0.05776478336608126,
+        "max_drawdown": 0.058720231839906045,
+        "annual_turnover": 5.658197911692741,
+        "average_weight": 0.5107677300275962,
+        "fees_on_initial_nav": 0.02992731518956454
+      },
+      "bills": {
+        "cagr": 0.041225258410511056,
+        "max_drawdown": 0.0,
+        "annual_turnover": 0.0,
+        "average_weight": 0.0,
+        "fees_on_initial_nav": 0.0
+      },
+      "passive": {
+        "cagr": 0.02759237003255577,
+        "max_drawdown": 0.04025728618727942,
+        "annual_turnover": 0.14936991901673474,
+        "average_weight": 0.24784067647594502,
+        "fees_on_initial_nav": 0.000720289040814422
+      },
+      "bills_excess": 0.016539524955570206,
+      "passive_excess": 0.030172413333525494,
+      "strategy_cost_drag": 0.00600616721417091,
+      "passive_cost_drag": 0.00015352690996572882
+    },
+    "25bp_5sessions": {
+      "strategy": {
+        "cagr": 0.04881909027180087,
+        "max_drawdown": 0.058720231839906045,
+        "annual_turnover": 5.653954815293548,
+        "average_weight": 0.5107677292472471,
+        "fees_on_initial_nav": 0.0732998069236904
+      },
+      "bills": {
+        "cagr": 0.041225258410511056,
+        "max_drawdown": 0.0,
+        "annual_turnover": 0.0,
+        "average_weight": 0.0,
+        "fees_on_initial_nav": 0.0
+      },
+      "passive": {
+        "cagr": 0.02736213894823103,
+        "max_drawdown": 0.040678631741522975,
+        "annual_turnover": 0.149343345721859,
+        "average_weight": 0.24784067647637936,
+        "fees_on_initial_nav": 0.0017997113407073346
+      },
+      "bills_excess": 0.007593831861289813,
+      "passive_excess": 0.02145695132356984,
+      "subperiods": {
+        "2022-01-01/2023-12-31": {
+          "strategy": {
+            "cagr": 0.07031471883162443,
+            "max_drawdown": 0.058720231839906045,
+            "annual_turnover": 5.480090119548357,
+            "average_weight": 0.5321385031418111,
+            "fees_on_initial_nav": 0.02815134848958217
+          },
+          "bills": {
+            "cagr": 0.03463140606788251,
+            "max_drawdown": 0.0,
+            "annual_turnover": 0.0,
+            "average_weight": 0.0,
+            "fees_on_initial_nav": 0.0
+          },
+          "passive": {
+            "cagr": 0.011037217137704669,
+            "max_drawdown": 0.040678631741522975,
+            "annual_turnover": 0.18430958220879248,
+            "average_weight": 0.24747398326719133,
+            "fees_on_initial_nav": 0.0009168791195027965
+          },
+          "bills_excess": 0.035683312763741926,
+          "passive_excess": 0.059277501693919765
+        },
+        "2024-01-01/2026-07-31": {
+          "strategy": {
+            "cagr": 0.03247568690507574,
+            "max_drawdown": 0.034853077764124385,
+            "annual_turnover": 5.788547845934047,
+            "average_weight": 0.4942240760733005,
+            "fees_on_initial_nav": 0.03941122468136642
+          },
+          "bills": {
+            "cagr": 0.046358568875545236,
+            "max_drawdown": 0.0,
+            "annual_turnover": 0.0,
+            "average_weight": 0.0,
+            "fees_on_initial_nav": 0.0
+          },
+          "passive": {
+            "cagr": 0.04018046137168829,
+            "max_drawdown": 0.00835841394200798,
+            "annual_turnover": 0.12227510326643858,
+            "average_weight": 0.2481245429055493,
+            "fees_on_initial_nav": 0.0008636621562366233
+          },
+          "bills_excess": -0.013882881970469496,
+          "passive_excess": -0.007704774466612552
+        }
+      },
+      "risk": {
+        "strategy": {
+          "annualized_monthly_volatility": 0.05521124189317881,
+          "monthly_sharpe_vs_bills": 0.1598972923520216
+        },
+        "bills": {
+          "annualized_monthly_volatility": 0.004543303482558059,
+          "monthly_sharpe_vs_bills": null
+        },
+        "passive": {
+          "annualized_monthly_volatility": 0.02070646457895809,
+          "monthly_sharpe_vs_bills": -0.6897322585402974
+        }
+      },
+      "strategy_cost_drag": 0.014951860308451304,
+      "passive_cost_drag": 0.00038375799429046786
+    },
+    "50bp_5sessions": {
+      "strategy": {
+        "cagr": 0.034077399366448935,
+        "max_drawdown": 0.05872023183990638,
+        "annual_turnover": 5.646911134533859,
+        "average_weight": 0.5107677279518271,
+        "fees_on_initial_nav": 0.14171418666918198
+      },
+      "bills": {
+        "cagr": 0.041225258410511056,
+        "max_drawdown": 0.0,
+        "annual_turnover": 0.0,
+        "average_weight": 0.0,
+        "fees_on_initial_nav": 0.0
+      },
+      "passive": {
+        "cagr": 0.026978578251563023,
+        "max_drawdown": 0.04138008638474777,
+        "annual_turnover": 0.14929911611946714,
+        "average_weight": 0.24784067647710306,
+        "fees_on_initial_nav": 0.003596056505604058
+      },
+      "bills_excess": -0.0071478590440621215,
+      "passive_excess": 0.0070988211148859115,
+      "strategy_cost_drag": 0.029693551213803238,
+      "passive_cost_drag": 0.0007673186909584739
+    },
+    "25bp_10sessions": {
+      "strategy": {
+        "cagr": 0.04880571038252279,
+        "max_drawdown": 0.05872044747811289,
+        "annual_turnover": 5.653959661000776,
+        "average_weight": 0.5107681736091728,
+        "fees_on_initial_nav": 0.07329792093432808
+      },
+      "bills": {
+        "cagr": 0.041225258410511056,
+        "max_drawdown": 0.0,
+        "annual_turnover": 0.0,
+        "average_weight": 0.0,
+        "fees_on_initial_nav": 0.0
+      },
+      "passive": {
+        "cagr": 0.027355480906077867,
+        "max_drawdown": 0.04067955288843683,
+        "annual_turnover": 0.14934289000827794,
+        "average_weight": 0.24784077182502645,
+        "fees_on_initial_nav": 0.0017996811917721056
+      },
+      "bills_excess": 0.007580451972011737,
+      "passive_excess": 0.021450229476444926,
+      "strategy_cost_drag": 0.01496524019772938,
+      "passive_cost_drag": 0.00039041603644363043
+    }
+  }
+}

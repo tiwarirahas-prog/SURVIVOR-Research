@@ -1,0 +1,507 @@
+{
+  "reviewed": "2026-12-10",
+  "developmentBefore": "2026-08-01",
+  "policy": "Research only. The 25 account bp/year net hurdle over bills and exposure-matched passive applies to deployment. Only BTC/ETH are approved in the BTC/ETH shared-capital offline risk budget: 5% per asset, 10% gross, modeled 1% loss in a simultaneous 30% gap including costs, plus independent stops and vetoes. The 3% ETF sleeve is a prior research sizing assumption. No added asset, order path, derivatives or leverage is authorized.",
+  "scoring": "Judgment scores, 1 to 5, not forecasts. Suitability weighs distinct economics, cash-long relevance, cost and effort. Evidence weighs auditable history, timing, execution and local verification. 5 = strong across the category, 3 = usable for bounded research with material gaps, 1 = insufficient. Sort by suitability, then evidence, then ID. No market has verified point-in-time execution evidence across the proposed window.",
+  "session": "Use completed core US sessions (09:30–16:00 ET, with holidays, half-days and DST). U.S. securities generally settle T+1. NYSE Arca's 23/5 schedule began December 6, 2026. Treat it as a distinct liquidity and timestamp regime, outside historical development. Compare concurrent periods in common UTC sessions; measure stress correlations and drawdowns on total returns. No new aligned performance estimates were calculated.",
+  "sessionSources": [
+    "https://www.nyse.com/trade/equities/extended-hours-trading",
+    "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/new-t1-settlement-cycle-what-investors-need-know-investor-bulletin",
+    "https://www.bis.org/publications/correlation-equity-and-bond-returns"
+  ],
+  "costMethod": "Cost levels are per traded side unless stated otherwise. ETF research scenarios use 10/25/50 bp base/adverse/stress before quote-supported calibration. Older F68 sensitivity uses 10/50 and S69 archive uses 50/100. The scenarios include spread crossing, slippage and commissions, without counting fund expenses twice in realized total returns. For every market, a quoted full spread measures neither a one-sided fill cost nor depth. Add delays, missing orders, clearing or conversion friction appropriate to each instrument. Missing historical quote costs stay unknown.",
+  "markets": [
+    {
+      "id": "US diversified ETFs",
+      "instruments": "SPY, QQQ, IWM, GLD, TLT, IEF",
+      "suitability": 5,
+      "evidence": 4,
+      "data": "Public issuer facts, distributions and indicative trading stats plus existing Yahoo daily adjusted history. SPY, IEF and DBC extension 2019-12-31 to 2026-07-31, 1,654 matched sessions; SPY and IEF have earlier local history. Other requested ETF histories are source leads only. Fund inception years: SPY 1993, QQQ 1999, IWM 2000, IEF/TLT 2002, GLD 2004. Require unadjusted OHLC, action-effective dates and frozen adjustment vintages.",
+      "liquidity": "Core session liquidity typically deep in SPY and QQQ. IEF issuer reports 1 bp 30-day median full spread and 11.0m shares average daily volume as of Dec 8. No historical spread distribution verified.",
+      "cost": "10/25/50 bp scenario per side. GLD and duration ETFs require premium/discount and open-gap checks.",
+      "risk": "SPY/QQQ/IWM share equity tails; QQQ adds growth-rate risk and IWM financing/cyclicality. TLT is more duration-sensitive than IEF. GLD adds USD and real-rate exposure. Inflation shocks can send stocks and duration down together; diversification is conditional.",
+      "operations": "Spot-long securities research only under core session/T+1 rules; issuer NAV is not an execution mark. No U.S. securities operating route approved.",
+      "bias": "Fixed surviving funds limit inference. Validate dividend, split, inception, benchmark and session identity. Do not treat current holdings as historical constituents.",
+      "local": "F68 unscaled ETF trend: +99.35 account bp vs matched passive at 50 bp/side on 2020–July 2026, high exposure and wide evidence uncertainty; archived max account drawdown 11.47% vs 13.91% matched at that setting. S69 scaled long-window: +3.66 vs matched and +11.11 vs bills at 50 bp/side; max account drawdown 0.26% vs 0.52% matched. No duration-switch or gold-complement validation.",
+      "sources": [
+        "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy",
+        "https://www.ishares.com/us/products/239456/ishares-710-year-treasury-bond-etf",
+        "https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf",
+        "https://www.spdrgoldshares.com/usa/gld/",
+        "https://www.ishares.com/us/products/239710/ishares-russell-2000-etf",
+        "https://www.invesco.com/qqq-etf/en/about.html",
+        "https://help.yahoo.com/kb/SLN28256.html",
+        "https://docs.alpaca.markets/us/docs/about-market-data-api"
+      ]
+    },
+    {
+      "id": "Crypto spot, majors",
+      "instruments": "BTC-USD, ETH-USD; BTCUSDT/ETHUSDT input proxies",
+      "suitability": 4,
+      "evidence": 4,
+      "data": "Free Coinbase public USD candles and books, incomplete history if there are no ticks; Binance timestamped downloadable spot candles/trades, with date-specific timestamp units. Local Coinbase hourly 2020-12-15 to 2026-07-31, 49,312 each. Historical Binance flow coverage verified for 2021–July 2026, without historical publication vintages or USD quotes.",
+      "liquidity": "Large markets on major venues; depth and spreads depend on pair, session and venue. Bounded Binance book snapshots record local receipt; no long historical spread/depth sample or same-day comparable venue liquidity audit.",
+      "cost": "Old simulation 40 bp fee + 10 bp slippage assumption per ordinary side; 80 + 20 on stressed exits. Coinbase Exchange currently lists taker tiers of 4–60 bp before spread and slippage. Use venue, tier and side-specific evidence; USDT conversion adds basis risk.",
+      "risk": "Large downside gaps and volatile trends. BTC/ETH share crash and liquidity regimes. Treat stablecoin and exchange stress as common dependencies.",
+      "operations": "24/7 UTC venue calendars, custody/fiat settlement venue-specific. BTC/ETH spot-long offline research and policy only.",
+      "bias": "Exchange listings, dead pairs, quote-asset denomination, trade corrections and rate limits. Snapshot is not fill data.",
+      "local": "S77 +6.82 account bp/year vs matched and +35.22 vs bills at 50 bp/side; max account drawdown 2.55% vs 2.34% matched, and consistency failed. Causal passive excess +3.28 bp. No independent delayed-fill order-flow alpha.",
+      "sources": [
+        "https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles",
+        "https://github.com/binance/binance-public-data",
+        "https://help.coinbase.com/en/exchange/trading-and-funding/exchange-fees",
+        "https://www.bis.org/publications/working-paper-1087-crypto-carry"
+      ]
+    },
+    {
+      "id": "US sector ETFs",
+      "instruments": "XLK, XLF, XLE, XLV",
+      "suitability": 4,
+      "evidence": 3,
+      "data": "Issuer split/distribution records and public Yahoo bars. Fixed original-sector local archive 1999-01-04–2019-12-31, 5,283 sessions each. No refreshed sector panel or first-receipt close history verified.",
+      "liquidity": "Liquid core-session funds with event-dependent depth. Issuer XLK page shows 1 bp median full spread as a recent snapshot, not as historical cost. Financial and energy news can change spreads abruptly.",
+      "cost": "10/25/50 bp scenario per side pending each fund and decision-window quote data. For EIA events, compare next-core-session fills and include premium and missed-fill stress.",
+      "risk": "Sector risk loads on growth rates (XLK), credit/curve (XLF), oil and earnings (XLE), and defensives/regulation (XLV). Shared equity drawdowns can overwhelm the sector spread.",
+      "operations": "Exchange core calendar and T+1. Cash-long research only. Match against equal-weight original sectors, SPY and bills when comparing rotation.",
+      "bias": "Selection of surviving funds, shifting classification, retrospective index weights and issuer actions. XLK split in 2025 is outside local sector archive; raw prices must reflect eligible adjustment dates.",
+      "local": "E66 sector rotation rejected. Published business-cycle result and oil-futures announcement evidence cannot validate sector ETF trades.",
+      "sources": [
+        "https://www.ssga.com/us/en/intermediary/etfs/state-street-technology-select-sector-spdr-etf-xlk",
+        "https://investors.statestreet.com/investor-news-events/press-releases/news-details/2025/State-Street-Investment-Management-Announces-Share-Splits-for-Five-Select-Sector-SPDR-ETFs/default.aspx",
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/ijfe.2882",
+        "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+      ]
+    },
+    {
+      "id": "Crypto spot, additional majors",
+      "instruments": "SOL-USD, XRP-USD; SOLUSDT/XRPUSDT source leads",
+      "suitability": 3,
+      "evidence": 2,
+      "data": "Public Coinbase pair endpoints and Binance spot archives. Earliest dates, usable depth, gaps and matched USD sessions need pair-level audit. No local continuous SOL/XRP panel verified. Coinbase XRP suspended in Jan 2021 before relisting in July 2023.",
+      "liquidity": "Potentially suitable in normal sessions on major venues. Compare pair-specific USD volume, effective spread and depth during selloffs. BTC spreads cannot substitute.",
+      "cost": "Same tier fee mechanism as venue; require asset-specific shock spread, price impact, execution lag and liquidity rejection. No auditable estimate for these pairs.",
+      "risk": "Higher coin-specific drawdowns, listing/regulatory jumps and crypto-wide risk. Extra names do not count as independent crash regimes.",
+      "operations": "24/7, custody/settlement differ by venue; cash-long concept only. No operating approval or policy grouping.",
+      "bias": "Listings, suspensions and dead pairs must be represented. Keep same venue/currency and freeze as-dated universe; never bridge XRP suspension synthetically.",
+      "local": "No validated SOL/XRP results. Use as future scope for comparing market-data feasibility only.",
+      "sources": [
+        "https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles",
+        "https://github.com/binance/binance-public-data",
+        "https://help.coinbase.com/en/exchange/trading-and-funding/exchange-fees",
+        "https://help.coinbase.com/en/coinbase/trading-and-funding/cryptocurrency-trading-pairs/ripple-sec"
+      ]
+    },
+    {
+      "id": "Large-cap US equities",
+      "instruments": "Time-dated US large-cap universe; liquid names as fixed case studies only",
+      "suitability": 3,
+      "evidence": 2,
+      "data": "Free EDGAR filings and dissemination information, issuer notices and Yahoo public history. Alpaca advertises free Basic history from 2016 and live IEX, subject to authentication and feed/data terms; no access requested. Full price, security lineage and terminal payoff panel not verified.",
+      "liquidity": "Megacaps often deep in core hours; effective spreads widen around filings, halts and openings. Current top-name liquidity cannot be assigned historically.",
+      "cost": "Base/adverse opening spread, delay, fees and gap sensitivity need a validated quote/order source; ETF costs are not single-name estimates.",
+      "risk": "Broad equity beta plus company, earnings and halt risks. Stocks share stress regimes despite differing industries.",
+      "operations": "Core calendar, T+1, proper corporate action timing. Cash-long conceptual only and no operating approval.",
+      "bias": "Need dated membership, corporate actions, identifiers through ticker changes and economically correct delisting cash or returns. EDGAR acceptance may precede usable dissemination.",
+      "local": "Earlier S76 free data join could not verify unbiased point-in-time prices and terminal outcomes; no generalization from today’s megacaps.",
+      "sources": [
+        "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+        "https://docs.alpaca.markets/us/docs/about-market-data-api",
+        "https://www.nyse.com/market-data/historical/"
+      ]
+    },
+    {
+      "id": "Major FX",
+      "instruments": "EUR/USD, USD/JPY, GBP/USD, USD/CHF",
+      "suitability": 2,
+      "evidence": 3,
+      "data": "Free FRED H.10 daily references, history varies by series and may reach decades; weekly Fed release. ECB euro-reference history broadly since 1999, usually around 16:00 CET on working days. Series download completeness and retail executable quotes unverified.",
+      "liquidity": "BIS April 2025 survey reports about USD 9.6tn/day across OTC FX instruments. OTC market-wide aggregate is distinct from accessible spot liquidity and spread.",
+      "cost": "Retail spread, settlement/roll and conversion vary by dealer and currency value-date; released reference marks cannot price a fill. No spread estimate adopted.",
+      "risk": "Rates and cross-country policy drive trends. Intervention, peg changes and funding squeezes cause gaps; USD and funding/quote direction drive correlation.",
+      "operations": "OTC approximately 24/5; usually T+2 for these pairs, holiday/currency exceptions. Research-only macro input. No FX operation or leveraged carry.",
+      "bias": "Different fix times and bid/ask conventions. Missing holidays and rebasing are distinct from outages; preserve fix/release timezone.",
+      "local": "No local FX strategy evidence. Useful for USD-risk diagnostics once synchronized without forward-filling unavailable releases.",
+      "sources": [
+        "https://fred.stlouisfed.org/categories/94?et=h10",
+        "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+        "https://www.bis.org/statistics/rpfx25_fx.pdf"
+      ]
+    },
+    {
+      "id": "Commodity and index futures",
+      "instruments": "CL, GC, ES, NQ; optional ZN duration reference",
+      "suitability": 1,
+      "evidence": 2,
+      "data": "Free CFTC archived positioning (selected formats from 2006), EIA releases and CME public delayed/contract information. Free full contract-level time-stamped settlements, book, rolls and deliverable prices not verified. CME DataMine/redistribution have data licensing requirements.",
+      "liquidity": "Front contracts generally liquid; history must track migration at rolls, overnight variation, product limits and event-specific spread. No live quote read.",
+      "cost": "Tick, commission, exchange fee, slippage and calendar roll; settlement print doesn't ensure fill, and back-adjusted levels cannot fill trades. No research fill cost calibrated.",
+      "risk": "ES/NQ overlap equity beta; energy/gold diversify through different drivers with roll, price-limit, expiry and macro shock risk.",
+      "operations": "Exchange-defined hours and daily breaks, delivery or cash settlement by product, variation margin. Education/comparison only; no use of derivatives trading path.",
+      "bias": "Dated contract and point-in-time roll rules essential; prevent backward-priced series bias. COT report release is later than positions as of Tuesday.",
+      "local": "Prior DBC ETF evidence includes roll and collateral already; that return is not a futures strategy reproduction. BTC/ETH basis is a signal with spot positions only.",
+      "sources": [
+        "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+        "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+        "https://www.cmegroup.com/articles/faqs/access-to-cme-group-settlement-data-faq.html",
+        "https://www.aqr.com/Insights/Research/Journal-Article/A-Century-of-Evidence-on-Trend-Following-Investing"
+      ]
+    }
+  ],
+  "leads": [
+    {
+      "name": "IEF/TLT duration choice using as-released inflation information",
+      "mechanism": "A rate repricing changes the risk of longer duration more than intermediate duration. Compare a single slow, long-only duration choice with a fixed mix; this targets inflation sensitivity instead of repeating ETF trend.",
+      "freeInputs": "Existing IEF/SPY and bill histories, publicly documented TLT daily marks/distributions and ALFRED vintages. Audit actual original release availability and vendor actions first.",
+      "hurdle": "Freeze one rule before a future experiment. Check dated inflation prints and TLT/IEF matched next-core-session prices, net performance and repricing regimes. A fixed switch may simply be unfunded duration beta. First audit a small dated sample across a normal session and inflation shock, using the BLS release clock and conservative availability if its original timestamp cannot be recovered. Stop before testing if release-to-next-session joins or actions cannot be reconciled.",
+      "comparison": "Hold gross exposure constant when possible, compare a duration-aware passive sleeve and bills, report duration, drawdown and adverse costs.",
+      "sources": [
+        "https://alfred.stlouisfed.org/",
+        "https://www.bis.org/publications/correlation-equity-and-bond-returns",
+        "https://www.ishares.com/us/products/239456/ishares-710-year-treasury-bond-etf",
+        "https://www.ishares.com/us/products/239454/ishares-20-year-treasury-bond-etf",
+        "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "https://www.bis.org/publications/qr-202612/rising-financing-costs-bite-markets"
+      ]
+    },
+    {
+      "name": "SPY/IEF/GLD complementary inflation-shock allocation",
+      "mechanism": "Gold introduces a different risk driver from nominal bonds and equities. Seek fewer joint losses during inflation stress through a fixed low-turnover allocation comparison. Gold can fall with equities when real yields rise.",
+      "freeInputs": "Existing SPY/IEF caches and issuer/public GLD daily history. ALFRED documents the macro-vintage evidence. Confirm GLD corporate-action history and synchronized core sessions first.",
+      "hurdle": "Assess passive diversification and stress-adjusted return first. Do not call risk reduction alpha or overlap lead 1 in a shared multiple-testing family without accounting for dependence.",
+      "comparison": "Compare against fixed funded mixes at identical average gross and bill carry, with marginal stress contribution and paired downside evidence.",
+      "sources": [
+        "https://www.spdrgoldshares.com/usa/gld/",
+        "https://www.nber.org/system/files/working_papers/w18706/w18706.pdf",
+        "https://www.bis.org/publications/correlation-equity-and-bond-returns",
+        "https://alfred.stlouisfed.org/"
+      ]
+    },
+    {
+      "name": "XLE following timestamped public EIA inventory releases",
+      "mechanism": "Unexpected physical tightness can affect energy cash-flow expectations. The published evidence concerns the immediate oil futures reaction; multiday XLE follow-through is unproven.",
+      "freeInputs": "EIA weekly releases and dated holiday calendars, existing XLE daily archive for preliminary joins and public issuer actions. Use first-public print and a fixed training-only seasonal expectation rather than needing paid market surveys.",
+      "hurdle": "Verify archived first prints and dates. Require independent evidence beyond the immediate futures reaction and enough post-delay XLE observations. Defer if a stock/beta-adjusted payoff cannot plausibly survive costs. EIA's current format transition is a parser/version consideration for future observations, separate from the frozen development sample.",
+      "comparison": "Next-core-session entry at earliest. Match SPY/sector and XLE passive, stress delayed execution, overlapping events and energy liquidity.",
+      "sources": [
+        "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+        "https://ir.eia.gov/",
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/fut.21850",
+        "https://www.eia.gov/petroleum/supply/weekly/index.php"
+      ]
+    }
+  ],
+  "freshness": "Sources reviewed December 10, 2026 IST. Dated issuer liquidity metadata and venue rules are context only. No new market-return series or historical outcomes at or after the exclusive cutoff were queried by the report. Public/free access is not a blanket redistribution licence. Follow provider terms, rate limits, appropriate access channels and local restrictions. Source documents update independently; this fixed review makes no live connectivity claims.",
+  "strategyFamilies": [
+    {
+      "id": "trend",
+      "name": "Trend following and momentum",
+      "mechanism": "Gradual repricing, flows and persistent risk regimes can sustain trends.",
+      "market": "Liquid broad or sector equity ETFs, Treasury and commodity-linked funds, major crypto spot; monthly decisions, multimonth lookback.",
+      "definition": "At the first eligible core session after month-end, use only the preceding 12 completed monthly total returns. Absolute trend uses their compounded sign. Relative strength ranks the same observations; a positive-only rule may hold bills. Preserve original archived definitions for comparisons.",
+      "support": [
+        {
+          "year": 2012,
+          "title": "Moskowitz, Ooi and Pedersen, Time Series Momentum",
+          "url": "https://pages.stern.nyu.edu/~lpederse/papers/TimeSeriesMomentum.pdf",
+          "finding": "Diversified futures evidence with long and short exposures."
+        }
+      ],
+      "caution": [
+        {
+          "year": 2016,
+          "title": "Kim, Tse and Wald, Time Series Momentum and Volatility Scaling",
+          "url": "https://www.sec.gov/about/divisions-offices/division-economic-risk-analysis/academic-publications/2016_kim_time-series-momentum_ap",
+          "finding": "Volatility scaling materially changed the reported result."
+        }
+      ],
+      "history": "Frozen daily total-return inputs, dated fund actions, completed common sessions and bills.",
+      "prospective": "Executable next-session bid/ask, orders, delay and omitted fills; freeze rule and cost convention.",
+      "cost": "ETF 10/25/50 bp per traded side are scenario assumptions pending validation; preserve 50/100 where required to compare archive results. Crypto costs are separate.",
+      "spot": "Positive trend long-or-cash is possible. Short futures legs omitted.",
+      "fortress": "Research-only ETF arithmetic; no ETF operating approval. BTC/ETH veto remains independent.",
+      "local": "P65/E66 sector and tactical SPY failed; T67/F68 research comparator; S69 +3.66 account bp/year vs matched at 50 bp/side, S70 relative strength faded under harsher costs, S72 ML/hybrid failed. Earlier V2/SMA200/MOM90 also screened.",
+      "limits": "Limited independent cycles, sensitivity to commodity sleeve, positive historical result can reflect systematic exposure.",
+      "opportunity": "Reuse S69 as a frozen control. Another lookback, closely related universe or ML wrapper lacks rationale.",
+      "merit": "External evidence; direct cash-long merit weak locally.",
+      "validation": "Archived development comparisons only; no qualified prediction.",
+      "deployment": "Ineligible. Existing FORTRESS, independently validated robustness and 25 account bp/year net over both controls remain mandatory."
+    },
+    {
+      "id": "volatility",
+      "name": "Volatility regime filtering",
+      "mechanism": "Volatility clusters and affects forecast uncertainty, drawdown, gaps and fills.",
+      "market": "Daily liquid ETFs and crypto; monthly or multiday risk updates with completed bars.",
+      "definition": "Compute 20-session standard deviation of completed daily log returns. Compare with a threshold estimated on an earlier training period and frozen before the test block. A risk filter can reduce an unchanged target at the next eligible session; separately compare equal-risk and gross-matched controls.",
+      "support": [
+        {
+          "year": 2017,
+          "title": "Moreira and Muir, Volatility-Managed Portfolios",
+          "url": "https://doi.org/10.1111/JOFI.12513",
+          "finding": "Historical factor results document risk-adjusted benefits."
+        }
+      ],
+      "caution": [
+        {
+          "year": 2020,
+          "title": "Cederburg et al., On the Performance of Volatility-Managed Portfolios",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X2030132X",
+          "finding": "Live-like and out-of-sample evidence depends on the strategy and estimation; spanning alpha alone is insufficient."
+        }
+      ],
+      "history": "Completed realized-volatility series; if implied volatility is used, venue history and original publication timing.",
+      "prospective": "Joined eligible and vetoed decisions, risk budgets, equity, quotes, realized costs and later outcomes.",
+      "cost": "Apply underlying market base/adverse scenarios, plus extra turnover, adverse exits and timing gaps.",
+      "spot": "Exposure reductions can be cash-long. No increase from sizing or Kelly.",
+      "fortress": "No change to FORTRESS; earlier BTC/ETH decision-ledger evidence is incomplete for attribution.",
+      "local": "S73 low-volatility schedules and expanding linear failed; DVOL and NFCI screened; volatility-aware sizing and cost-aware entry remain deferred.",
+      "limits": "Realized volatility does not determine return direction. Scale changes can mimic better risk adjustment. Few genuinely separate shock episodes.",
+      "opportunity": "Watch prospective evidence for a risk-only calibration study; keep GLD passive diversification distinct from filtering.",
+      "merit": "Risk diagnostic; directional edge unproven.",
+      "validation": "No validated incremental alpha.",
+      "deployment": "Ineligible. Existing FORTRESS, independently validated robustness and 25 account bp/year net over both controls remain mandatory."
+    },
+    {
+      "id": "lead-lag",
+      "name": "Cross-asset lead?lag",
+      "mechanism": "Information can reach related markets at different speeds via liquidity, ownership or price discovery.",
+      "market": "Energy-sector ETF and oil data, equities and crypto; multiday after available information.",
+      "definition": "Use a completed leader mark or original external release keyed by availability, align in UTC, and delay the follower entry to an eligible future session. Freeze leader, definition, direction and horizon. XLE example: first EIA commercial crude stock-change print minus a trailing seasonal baseline formed from earlier first prints; negative residual indicates a larger draw or smaller build than baseline.",
+      "support": [
+        {
+          "year": 2026,
+          "title": "Intraday Liquidity in International Crude Oil Futures Markets",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/fut.70106",
+          "finding": "EIA release is associated with multiple oil futures moves intraday."
+        }
+      ],
+      "caution": [
+        {
+          "year": 2018,
+          "title": "The Impact of Crude Oil Inventory Announcements on Prices",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/fut.21850",
+          "finding": "Oil futures changes can precede the release, and announcement-day evidence does not establish next-session XLE alpha."
+        }
+      ],
+      "history": "Original EIA issues and historical release exceptions, a fixed definition excluding SPR, synchronized XLE and controls, issuer actions.",
+      "prospective": "Release receipt, delay, executable ETF quote, subsequent prices and missed observations.",
+      "cost": "ETF 10/25/50 bp per side as scenarios. Compare identical execution for controls and flag opening gaps.",
+      "spot": "XLE long-or-bills; commodity prices and futures are contextual only.",
+      "fortress": "ETF research-only; no derivatives trading or new policy instruments.",
+      "local": "XLK to BTC/ETH lacked usable timestamped close and independent delayed payoff; Treasury cash drawdown and CPI-crypto deferred. XLE/EIA was listed, never tested. CPI/IEF-TLT deferred after source audit.",
+      "limits": "Stale/asynchronous prices, common macro exposures, expectation proxy differs from consensus, API preannouncement information and publication revision risk.",
+      "opportunity": "Only active feasibility priority: audit first EIA releases, XLE overlaps and independently supported delayed ETF effect.",
+      "merit": "Research lead, unproven.",
+      "validation": "No SURVIVOR XLE event returns calculated.",
+      "deployment": "Ineligible. Existing FORTRESS, independently validated robustness and 25 account bp/year net over both controls remain mandatory."
+    },
+    {
+      "id": "mean-reversion",
+      "name": "Short-term mean reversion",
+      "mechanism": "Forced inventory rebalancing can temporarily move price away from a market-adjusted level.",
+      "market": "Liquid broad ETFs, large-cap shares, major crypto; daily observation and days-long hold.",
+      "definition": "Measure a completed one-session residual, such as asset total return minus beta times benchmark return, where beta was fitted only on earlier observations. Compare with a fixed negative threshold estimated before the test. Enter at a later eligible ask and exit at an eligible bid after a fixed horizon.",
+      "support": [
+        {
+          "year": 2012,
+          "title": "De Groot, Huij and Zhou, Another Look at Trading Costs and Short-Term Reversal Profits",
+          "url": "https://doi.org/10.1016/j.jbankfin.2011.07.015",
+          "finding": "Large-cap and lower-turnover construction materially reduce trading costs."
+        }
+      ],
+      "caution": [
+        {
+          "year": 2014,
+          "title": "Hendershott and Seasholes, Liquidity Provision and Stock Return Predictability",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0378426614000028",
+          "finding": "Inventory effects vary across participants and short-horizon reversion is difficult to identify in aggregate."
+        }
+      ],
+      "history": "Continuous prices and eligible security set, quotes, corporate actions, halts, and factor returns observed by decision time.",
+      "prospective": "Signed flows or documented forced event, quote at delayed entry, selection and outcome timestamps.",
+      "cost": "Avoid assuming close or mid fills. Session spread, slippage and both sides matter; no zero-cost limit shortcut.",
+      "spot": "Buy temporarily weak names or remain in cash; loses the short hedge.",
+      "fortress": "Independent cash, shock and exit vetoes. No equity operating universe.",
+      "local": "S71 monthly reversal failed with worse drawdown. Forced liquidations, USDT depeg and outage reversion screened. Monthly failure does not settle a distinct documented daily inventory shock.",
+      "limits": "Transient price pressure and news are hard to distinguish. Survivorship, bid-ask bounce and clustered events inflate samples.",
+      "opportunity": "Defer until a free timestamped exogenous shock and independent executable residual evidence exist.",
+      "merit": "Conditional external support, no admitted local signal.",
+      "validation": "Monthly reversal rejected; distinct short-horizon event unvalidated.",
+      "deployment": "Ineligible. Existing FORTRESS, independently validated robustness and 25 account bp/year net over both controls remain mandatory."
+    },
+    {
+      "id": "calendar",
+      "name": "Calendar and session effects",
+      "mechanism": "Recurring liquidity provision, institutional scheduling and funding changes can separate overnight and core-session behavior.",
+      "market": "U.S. ETF core opens/closes or crypto UTC sessions; intraday/overnight.",
+      "definition": "Set exchange calendar, time zone, DST, early closes and considered session in advance. Submit an unconditional scheduled decision before the auction cutoff, or after a completed signal for the next eligible quote. Compare the predeclared session to an unconditional exposure-matched control.",
+      "support": [
+        {
+          "year": 2019,
+          "title": "Lou, Polk and Skouras, A Tug of War",
+          "url": "https://doi.org/10.1016/j.jfineco.2019.03.011",
+          "finding": "Documented decomposition of equity strategies into intraday and overnight effects."
+        }
+      ],
+      "caution": [
+        {
+          "year": 2001,
+          "title": "Sullivan, Timmermann and White, Dangers of Data Mining",
+          "url": "https://doi.org/10.1016/S0304-4076(01)00077-X",
+          "finding": "Calendar effects are sensitive to correcting for the many searched rules."
+        }
+      ],
+      "history": "Historical auction cutoffs, core calendar, prices, splits and dividends; treat 23/5 launch separately from core history.",
+      "prospective": "Timestamped orders, auction fills or contemporaneous quotes, DST/holiday and closure records.",
+      "cost": "Two crossings per round trip, auction slippage, missed auctions and gap risk. A 1 bp round-trip assumption is merely sensitivity.",
+      "spot": "Cash-long session exposure possible, without shorting.",
+      "fortress": "Independent cutoff, spread and risk checks. No extended-hours path approved.",
+      "local": "SPY overnight inventory premium, pre-FOMC equity drift and BTC/ETH weekend effects already screened; no new variant.",
+      "limits": "Multiplicity, exposure-clock differences, nontrading-session gap risk and regime changes.",
+      "opportunity": "No further screen without a documented structural change and evaluation dates outside inspected history.",
+      "merit": "Mechanism-specific published evidence; weak local execution case.",
+      "validation": "Deferred screens; no prospective validation.",
+      "deployment": "Ineligible. Existing FORTRESS, independently validated robustness and 25 account bp/year net over both controls remain mandatory."
+    },
+    {
+      "id": "relative-value",
+      "name": "Relative value, spot rotation and pairs",
+      "mechanism": "Convergence or financing pressure between economically related instruments can carry information, but spreads can widen.",
+      "market": "Daily to monthly spot ETF and major crypto observations; derivatives may provide observations only.",
+      "definition": "Record both legs on the same completed, eligible timestamp. For dated basis use matched contract identity, spot denomination and remaining days to expiry; freeze the maturity convention and use only past observations for any percentile. Spot rotation holds one asset or cash rather than trading both spread legs.",
+      "support": [
+        {
+          "year": 2006,
+          "title": "Gatev, Goetzmann and Rouwenhorst, Pairs Trading",
+          "url": "https://academic.oup.com/rfs/article-abstract/19/3/797/1646694",
+          "finding": "Classic paired long-short construction."
+        },
+        {
+          "year": 2023,
+          "title": "BIS, Crypto Carry",
+          "url": "https://www.bis.org/publications/working-paper-1087-crypto-carry",
+          "finding": "Financing demand and limited arbitrage capital explain time-varying basis."
+        }
+      ],
+      "caution": [
+        {
+          "year": 2012,
+          "title": "Do and Faff, Are Pairs Trading Profits Robust to Trading Costs?",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1475-6803.2012.01317.x",
+          "finding": "Costs and later samples eroded earlier paired-strategy results."
+        }
+      ],
+      "history": "Dated contract calendars, prices, distribution conventions, event vintages and hedge accounting in papers.",
+      "prospective": "Basis/price receipt, delayed spot bid/ask and order decisions with fees and reservations.",
+      "cost": "Cost on each traded leg; spot-to-spot switch normally incurs sale plus purchase. Futures roll and borrow costs apply only to external comparisons.",
+      "spot": "Spot rotation is directional. Market-neutral pairs and cash-and-carry require prohibited legs.",
+      "fortress": "Approved BTC/ETH only within independent shared veto; ETF examples are research only.",
+      "local": "E66 sector rotation rejected. S70 relative strength failed; S74 carry faded under severe costs. S77 basis +6.82 bp/year vs matched at 50 bp/side; robustness and drawdown failed.",
+      "limits": "Contract identity, changing correlations, denominators and sparse overlapping samples. Dividends are part of total return.",
+      "opportunity": "Keep basis as a comparator. No minor repeat without a distinct source and independently verified delayed payoff.",
+      "merit": "Relative pricing is well motivated; transfer to spot-only uncertain.",
+      "validation": "S77 failed full qualification; no market-neutral implementation.",
+      "deployment": "Ineligible. Existing FORTRESS, independently validated robustness and 25 account bp/year net over both controls remain mandatory."
+    },
+    {
+      "id": "microstructure",
+      "name": "Market microstructure, order-book imbalance and execution",
+      "mechanism": "Aggressive trades and queues reveal immediacy demand, price impact and adverse selection.",
+      "market": "Liquid BTC/ETH spot; SOL/XRP only once pair venue history and depth are verified; event/minute horizons for execution.",
+      "definition": "For signed flow use (2 ? taker-buy volume ? total volume) ? total volume on a completed bin with positive volume. For book imbalance use (bid size ? ask size) ? summed size at a timestamped quote; treat them as different features. Join only to later quotes on a named venue/currency and reject stale input.",
+      "support": [
+        {
+          "year": 2014,
+          "title": "Cont, Kukanov and Stoikov, The Price Impact of Order Book Events",
+          "url": "https://arxiv.org/abs/1011.6402",
+          "finding": "Short-interval equity price impact depends on order flow imbalance and depth."
+        },
+        {
+          "year": 2026,
+          "title": "Anastasopoulos et al., Cryptocurrency Order Flow",
+          "url": "https://doi.org/10.1016/j.finmar.2026.101047",
+          "finding": "Broad cross-sectional crypto flow result uses different venues, currency and universe."
+        }
+      ],
+      "caution": [
+        {
+          "year": 2023,
+          "title": "Koutmos, Bitcoin Order-Flow Imbalance",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10040314/#Tab1",
+          "finding": "Lag estimates for BTC do not establish delayed net returns or ETH replication."
+        }
+      ],
+      "history": "Same-venue/currency quotes or checksummed trades with original availability, listing dates and timestamp units; later exit prices.",
+      "prospective": "Quote receipts, clock and exchange timestamp when present, candidate signals, delayed bid/ask, misses, queue/size and impact. Original observer records receipts only.",
+      "cost": "Archived modeled ordinary 50 bp/side and severe 100 bp/side are scenarios; verify tier and effective spread. Adverse conditions include gap, delayed execution and missed orders.",
+      "spot": "Can inform spot-long entry or execution diagnostics. Market making or hedge legs outside scope.",
+      "fortress": "No reservation, stop, capacity or cash bypass. Reporting remains separate from simulator.",
+      "local": "H63/H64 established hourly ambiguity and execution sensitivities, not alpha. Flow audit verified 2,038 daily bins and 2,036 delayed USD marks per asset. Observation sample is tiny. Cost-aware filter deferred.",
+      "limits": "USDT versus USD basis, no long point-in-time quote archive, and clustered observations across symbols; fills remain unobserved.",
+      "opportunity": "Preserve observation and ledger; no signal test until independent delayed-fill evidence and sufficient causal episode data.",
+      "merit": "Relevant for execution quality; transferable multiday signal unproven.",
+      "validation": "No validated BTC/ETH or additional-asset predictive edge.",
+      "deployment": "Ineligible. Existing FORTRESS, independently validated robustness and 25 account bp/year net over both controls remain mandatory."
+    }
+  ],
+  "opportunities": [
+    {
+      "rank": 1,
+      "name": "XLE after first-public EIA petroleum inventory data",
+      "family": "lead-lag",
+      "status": "Research lead ? verify source and transfer",
+      "why": "Distinct physical market information, free EIA archive, weekly rather than intraday turnover, liquid core-session proxy. Inventory news can affect oil exposure, while XLE also carries equity and issuer risk.",
+      "evidence": "Earlier lead only. E66 tested sector rotation, not this event. The frozen sector panel ends in 2019.",
+      "gap": "Free original issue/holiday timestamp consistency, synchronized ex-date-aware XLE history, and independently supported next-session XLE excess after costs. Published oil-futures moves and pre-release reactions are inadequate.",
+      "source": "https://www.eia.gov/petroleum/supply/weekly/index.php"
+    },
+    {
+      "rank": 2,
+      "name": "SPY/IEF/GLD fixed allocation for inflation stress",
+      "family": "portfolio diversification companion",
+      "status": "Risk research only ? deferred",
+      "why": "Low-turnover cash-long exposure across equity, duration and bullion factors. Common data and realistic cost modeling are feasible, but real yield shocks can hit all three.",
+      "evidence": "3,917 matched pre-holdout sessions and cash-event audit completed. General safe-haven findings are conditional.",
+      "gap": "Several independently timed, causally identified stress regimes; distinguish risk reduction from timing alpha.",
+      "source": "https://www.elibrary.imf.org/abstract/journals/068/2026/007/article-A001-en.xml"
+    },
+    {
+      "rank": 3,
+      "name": "SPY/IEF/DBC monthly diversified trend",
+      "family": "trend",
+      "status": "Archived comparator ? no repeat",
+      "why": "Auditable deep data and low turnover. Preserves a reproducible baseline for any genuinely distinct return driver. Inflation sensitivity and DBC roll exposure are material.",
+      "evidence": "S69 at 50 bp/side: +3.66 account bp/year matched and +11.11 vs bills. F68's unscaled result does not establish a FORTRESS path.",
+      "gap": "Weak direct net economics and regime robustness. No case to repeat with a new lookback or ML wrapper.",
+      "source": "https://www.aqr.com/Insights/Datasets/Time-Series-Momentum-Original-Paper-Data"
+    },
+    {
+      "rank": 4,
+      "name": "BTC/ETH delayed spot flow and execution",
+      "family": "microstructure",
+      "status": "Execution evidence only ? signal deferred",
+      "why": "Deepest crypto cache and functioning observer; 24/7 public timestamps, but venue fragmentation, same-crash risk and higher fees limit transfer. SOL/XRP remain data leads.",
+      "evidence": "Daily signed-input sequence and USD proxy joins verified. Local receipt-stamped quotes have thin prospective coverage.",
+      "gap": "Same-venue delayed, after-cost multiday results and historical as-known availability. No inference from SOL/XRP current listings or USDT-to-USD marks.",
+      "source": "https://github.com/binance/binance-public-data"
+    },
+    {
+      "rank": 5,
+      "name": "Large-cap equity earnings-underreaction with original filings",
+      "family": "fundamental event companion",
+      "status": "Data-blocked ? watch only",
+      "why": "Hours-to-weeks underreaction has a distinct fundamentals mechanism and a public filing clock. Liquid names reduce execution friction but external evidence finds less drift there.",
+      "evidence": "S75 selected a point-in-time source audit after the bounded programme. S76 verified EDGAR timestamps but could not join an unbiased security-level market dataset. Neither study validated an earnings-underreaction strategy.",
+      "gap": "As-known earnings surprise, filings vs public release chronology, action/delisting-aware dated membership, and independent liquid-name net effects. Do not screen present-day survivors as a historical universe.",
+      "source": "https://ideas.repec.org/a/taf/ufajxx/v65y2009i4p18-32.html"
+    }
+  ],
+  "nextResearch": {
+    "candidate": "XLE after first-public EIA petroleum inventory data",
+    "status": "Source audit only. No experiment admitted.",
+    "audit": "Review at most six original pre-holdout EIA issues spanning ordinary releases, a holiday schedule exception and distinct oil regimes. Verify first-public stock-change values and release clocks, join to existing price/action evidence where dates overlap, and look for independent delayed XLE evidence. Use the existing runner only if an experiment is later admitted.",
+    "conditionalExperiment": "If the audit establishes reproducible first prints and a credible delayed effect, preregister one weekly fixed rule using a negative commercial-crude-change residual relative to the median of corresponding seasonal weeks from the prior five years, all using earliest archived prints. Enter XLE at the next core open after a negative signal and hold until the fifth subsequent core open or before the next eligible signal, whichever comes first. Stay in bills otherwise. Freeze norms, session rules and study window before returns are computed. Compare a static XLE-plus-bills sleeve using a gross exposure fixed from the preceding block, an unconditional event-calendar XLE control with training-fixed allocation, and all bills with identical cash carry. Report realized exposure differences and use SPY as a broad-equity diagnostic. Require a positive after-cost benchmark-relative effect across chronological blocks, plausible adverse costs and enough disjoint episodes with paired uncertainty. No parameter search. The 25 account bp/year hurdle remains a deployment gate.",
+    "stop": "Stop before preregistration if reliable release-to-price/action alignment, independent post-delay evidence or enough separately timed episodes remain missing."
+  },
+  "qualification": "Research merit is external rationale plus reproducible causal inputs and credible net economics. Validated predictive value requires fixed chronological evaluation with both benchmarks, adverse costs and independent evidence. Deployment additionally requires approved FORTRESS, the unchanged 25 account bp/year net hurdle over both bills and exposure-matched passive, independent prospective validation and authorization. No record is deployment-qualified.",
+  "opportunityRanking": "Judgment ranking by distinct economic driver, independently supported transfer, data quality, execution realism, diversification, FORTRESS path and marginal research effort. Ranking includes comparators and blocked leads for context. Only the first is a next action."
+}

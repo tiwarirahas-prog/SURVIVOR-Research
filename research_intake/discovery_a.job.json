@@ -1,0 +1,16 @@
+{
+  "id": "discovery_v2_funding_a",
+  "hypothesis": "Negative settled perpetual funding during a spot uptrend adds delayed, after-cost spot returns relative to the same trend without funding.",
+  "kind": "crypto_a",
+  "years": [
+    2022,
+    2025
+  ],
+  "seconds": 120,
+  "prerequisites": {
+    "source": "research_intake/discovery_a.md",
+    "sha256": "ea31ec69b8c8f91079c9ba94da951f7fe6b0ce996a6ecda6a7a93dcc91b5a86f",
+    "admission": "Complete timestamp-aligned settlements and delayed spot bars, with fixed causal delay and all published limitations."
+  },
+  "forecasts": []
+}

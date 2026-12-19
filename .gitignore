@@ -1,0 +1,6 @@
+
+*.sqlite
+*.db
+cache/
+raw_data/
+__pycache__/

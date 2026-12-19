@@ -1,0 +1,1850 @@
+{
+ "crypto": [
+  {
+   "mode": "V2",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 0,
+   "net": 0.7219000000000086,
+   "dd": 0.7079254466014095,
+   "n": 38,
+   "pf": 1.6541319318593692,
+   "expectancy_usd": 1.8997368421052634,
+   "sharpe": 0.5017840275036559,
+   "asset_pnl_usd": {
+    "BTC": -6.55,
+    "ETH": 78.74
+   },
+   "closed": {
+    "BTC": 19,
+    "ETH": 19
+   },
+   "weights": {
+    "BTC": 0.0019365140868353489,
+    "ETH": 0.0027057537579693995
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "V2",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 1,
+   "net": 0.3541999999999934,
+   "dd": 0.44088964483279813,
+   "n": 29,
+   "pf": 1.4165588615782665,
+   "expectancy_usd": 1.2213793103448276,
+   "sharpe": 0.36891145375811124,
+   "asset_pnl_usd": {
+    "BTC": 4.06,
+    "ETH": 31.36
+   },
+   "closed": {
+    "BTC": 10,
+    "ETH": 19
+   },
+   "weights": {
+    "BTC": 0.0015257488329004844,
+    "ETH": 0.0024298901029633307
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.3949450229348006
+  },
+  {
+   "mode": "V2",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 2,
+   "net": -0.3098000000000045,
+   "dd": 0.34099326910677075,
+   "n": 10,
+   "pf": 0.0,
+   "expectancy_usd": -3.0980000000000003,
+   "sharpe": -3.4319414410853843,
+   "asset_pnl_usd": {
+    "BTC": -8.55,
+    "ETH": -22.43
+   },
+   "closed": {
+    "BTC": 3,
+    "ETH": 7
+   },
+   "weights": {
+    "BTC": 0.0002920466609419978,
+    "ETH": 0.0001864161286575118
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.13878640790581098
+  },
+  {
+   "mode": "V2",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 3,
+   "net": 0.5201999999999929,
+   "dd": 0.7243199254149957,
+   "n": 43,
+   "pf": 1.3985290737761433,
+   "expectancy_usd": 1.2097674418604651,
+   "sharpe": 0.25248808599044126,
+   "asset_pnl_usd": {
+    "BTC": -11.13,
+    "ETH": 63.15
+   },
+   "closed": {
+    "BTC": 20,
+    "ETH": 23
+   },
+   "weights": {
+    "BTC": 0.0009874907110420785,
+    "ETH": 0.0013462431687616605
+   },
+   "ambiguous": 0,
+   "review": true,
+   "halt": false
+  },
+  {
+   "mode": "V2",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 0,
+   "net": 0.7219000000000086,
+   "dd": 0.7079254466014095,
+   "n": 38,
+   "pf": 1.6541319318593692,
+   "expectancy_usd": 1.8997368421052634,
+   "sharpe": 0.5017840275036559,
+   "asset_pnl_usd": {
+    "BTC": -6.55,
+    "ETH": 78.74
+   },
+   "closed": {
+    "BTC": 19,
+    "ETH": 19
+   },
+   "weights": {
+    "BTC": 0.0019365140868353489,
+    "ETH": 0.0027057537579693995
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "V2",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 1,
+   "net": 0.3541999999999934,
+   "dd": 0.44088964483279813,
+   "n": 29,
+   "pf": 1.4165588615782665,
+   "expectancy_usd": 1.2213793103448276,
+   "sharpe": 0.36891145375811124,
+   "asset_pnl_usd": {
+    "BTC": 4.06,
+    "ETH": 31.36
+   },
+   "closed": {
+    "BTC": 10,
+    "ETH": 19
+   },
+   "weights": {
+    "BTC": 0.0015257488329004844,
+    "ETH": 0.0024298901029633307
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.3949450229348006
+  },
+  {
+   "mode": "V2",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 2,
+   "net": -0.3098000000000045,
+   "dd": 0.34099326910677075,
+   "n": 10,
+   "pf": 0.0,
+   "expectancy_usd": -3.0980000000000003,
+   "sharpe": -3.4319414410853843,
+   "asset_pnl_usd": {
+    "BTC": -8.55,
+    "ETH": -22.43
+   },
+   "closed": {
+    "BTC": 3,
+    "ETH": 7
+   },
+   "weights": {
+    "BTC": 0.0002920466609419978,
+    "ETH": 0.0001864161286575118
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.13878640790581098
+  },
+  {
+   "mode": "V2",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 3,
+   "net": 0.5201999999999929,
+   "dd": 0.7243199254149957,
+   "n": 43,
+   "pf": 1.3985290737761433,
+   "expectancy_usd": 1.2097674418604651,
+   "sharpe": 0.25248808599044126,
+   "asset_pnl_usd": {
+    "BTC": -11.13,
+    "ETH": 63.15
+   },
+   "closed": {
+    "BTC": 20,
+    "ETH": 23
+   },
+   "weights": {
+    "BTC": 0.0009874907110420785,
+    "ETH": 0.0013462431687616605
+   },
+   "ambiguous": 0,
+   "review": true,
+   "halt": false
+  },
+  {
+   "mode": "SMA200",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 0,
+   "net": 0.1482999999999901,
+   "dd": 0.374832584066187,
+   "n": 14,
+   "pf": 1.4024423337856173,
+   "expectancy_usd": 1.0592857142857144,
+   "sharpe": 0.21615816255691256,
+   "asset_pnl_usd": {
+    "BTC": 21.29,
+    "ETH": -6.46
+   },
+   "closed": {
+    "BTC": 7,
+    "ETH": 7
+   },
+   "weights": {
+    "BTC": 0.0009306454061065204,
+    "ETH": 0.0006946458034284788
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "SMA200",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 1,
+   "net": -0.34800000000000386,
+   "dd": 0.5333000000000032,
+   "n": 16,
+   "pf": 0.333843797856049,
+   "expectancy_usd": -2.175,
+   "sharpe": -0.7223756187694503,
+   "asset_pnl_usd": {
+    "BTC": -15.33,
+    "ETH": -19.47
+   },
+   "closed": {
+    "BTC": 6,
+    "ETH": 10
+   },
+   "weights": {
+    "BTC": 0.00039618060476431105,
+    "ETH": 0.000547730300895792
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.14237439936386487
+  },
+  {
+   "mode": "SMA200",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 2,
+   "net": 0.0,
+   "dd": 0.0,
+   "n": 0,
+   "pf": null,
+   "expectancy_usd": null,
+   "sharpe": null,
+   "asset_pnl_usd": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "closed": {
+    "BTC": 0,
+    "ETH": 0
+   },
+   "weights": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.03281370878646106
+  },
+  {
+   "mode": "SMA200",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 3,
+   "net": -0.2006999999999981,
+   "dd": 0.8801152657460509,
+   "n": 30,
+   "pf": 0.7750252213877368,
+   "expectancy_usd": -0.669,
+   "sharpe": -0.15975322491641447,
+   "asset_pnl_usd": {
+    "BTC": 5.92,
+    "ETH": -25.99
+   },
+   "closed": {
+    "BTC": 13,
+    "ETH": 17
+   },
+   "weights": {
+    "BTC": 0.0006134990114336696,
+    "ETH": 0.0005572886946235084
+   },
+   "ambiguous": 0,
+   "review": true,
+   "halt": false
+  },
+  {
+   "mode": "SMA200",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 0,
+   "net": 0.1482999999999901,
+   "dd": 0.374832584066187,
+   "n": 14,
+   "pf": 1.4024423337856173,
+   "expectancy_usd": 1.0592857142857144,
+   "sharpe": 0.21615816255691256,
+   "asset_pnl_usd": {
+    "BTC": 21.29,
+    "ETH": -6.46
+   },
+   "closed": {
+    "BTC": 7,
+    "ETH": 7
+   },
+   "weights": {
+    "BTC": 0.0009306454061065204,
+    "ETH": 0.0006946458034284788
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "SMA200",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 1,
+   "net": -0.34800000000000386,
+   "dd": 0.5333000000000032,
+   "n": 16,
+   "pf": 0.333843797856049,
+   "expectancy_usd": -2.175,
+   "sharpe": -0.7223756187694503,
+   "asset_pnl_usd": {
+    "BTC": -15.33,
+    "ETH": -19.47
+   },
+   "closed": {
+    "BTC": 6,
+    "ETH": 10
+   },
+   "weights": {
+    "BTC": 0.00039618060476431105,
+    "ETH": 0.000547730300895792
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.14237439936386487
+  },
+  {
+   "mode": "SMA200",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 2,
+   "net": 0.0,
+   "dd": 0.0,
+   "n": 0,
+   "pf": null,
+   "expectancy_usd": null,
+   "sharpe": null,
+   "asset_pnl_usd": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "closed": {
+    "BTC": 0,
+    "ETH": 0
+   },
+   "weights": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.03281370878646106
+  },
+  {
+   "mode": "SMA200",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 3,
+   "net": -0.2006999999999981,
+   "dd": 0.8801152657460509,
+   "n": 30,
+   "pf": 0.7750252213877368,
+   "expectancy_usd": -0.669,
+   "sharpe": -0.15975322491641447,
+   "asset_pnl_usd": {
+    "BTC": 5.92,
+    "ETH": -25.99
+   },
+   "closed": {
+    "BTC": 13,
+    "ETH": 17
+   },
+   "weights": {
+    "BTC": 0.0006134990114336696,
+    "ETH": 0.0005572886946235084
+   },
+   "ambiguous": 0,
+   "review": true,
+   "halt": false
+  },
+  {
+   "mode": "MOM90",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 0,
+   "net": 0.12300000000000644,
+   "dd": 0.39885528533110115,
+   "n": 15,
+   "pf": 1.3122619954303123,
+   "expectancy_usd": 0.82,
+   "sharpe": 0.17927226539234326,
+   "asset_pnl_usd": {
+    "BTC": 21.29,
+    "ETH": -8.99
+   },
+   "closed": {
+    "BTC": 7,
+    "ETH": 8
+   },
+   "weights": {
+    "BTC": 0.0009306452892380867,
+    "ETH": 0.0007009811497700782
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "MOM90",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 1,
+   "net": -0.048199999999998244,
+   "dd": 0.5010556676437128,
+   "n": 18,
+   "pf": 0.9161593320577491,
+   "expectancy_usd": -0.2677777777777778,
+   "sharpe": -0.07168089979752411,
+   "asset_pnl_usd": {
+    "BTC": -12.31,
+    "ETH": 7.49
+   },
+   "closed": {
+    "BTC": 5,
+    "ETH": 13
+   },
+   "weights": {
+    "BTC": 0.00033443314846403076,
+    "ETH": 0.0013462659460809895
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.14287080496717675
+  },
+  {
+   "mode": "MOM90",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 2,
+   "net": 0.0,
+   "dd": 0.0,
+   "n": 0,
+   "pf": null,
+   "expectancy_usd": null,
+   "sharpe": null,
+   "asset_pnl_usd": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "closed": {
+    "BTC": 0,
+    "ETH": 0
+   },
+   "weights": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.06193209570752867
+  },
+  {
+   "mode": "MOM90",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 3,
+   "net": -0.05070000000000352,
+   "dd": 0.5848331543467866,
+   "n": 30,
+   "pf": 0.9448853136210458,
+   "expectancy_usd": -0.16899999999999998,
+   "sharpe": -0.03839991851500688,
+   "asset_pnl_usd": {
+    "BTC": 9.35,
+    "ETH": -14.42
+   },
+   "closed": {
+    "BTC": 11,
+    "ETH": 19
+   },
+   "weights": {
+    "BTC": 0.0005124944792215986,
+    "ETH": 0.0007162248930464306
+   },
+   "ambiguous": 0,
+   "review": true,
+   "halt": false
+  },
+  {
+   "mode": "MOM90",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 0,
+   "net": 0.12300000000000644,
+   "dd": 0.39885528533110115,
+   "n": 15,
+   "pf": 1.3122619954303123,
+   "expectancy_usd": 0.82,
+   "sharpe": 0.17927226539234326,
+   "asset_pnl_usd": {
+    "BTC": 21.29,
+    "ETH": -8.99
+   },
+   "closed": {
+    "BTC": 7,
+    "ETH": 8
+   },
+   "weights": {
+    "BTC": 0.0009306452892380867,
+    "ETH": 0.0007009811497700782
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "MOM90",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 1,
+   "net": -0.048199999999998244,
+   "dd": 0.5010556676437128,
+   "n": 18,
+   "pf": 0.9161593320577491,
+   "expectancy_usd": -0.2677777777777778,
+   "sharpe": -0.07168089979752411,
+   "asset_pnl_usd": {
+    "BTC": -12.31,
+    "ETH": 7.49
+   },
+   "closed": {
+    "BTC": 5,
+    "ETH": 13
+   },
+   "weights": {
+    "BTC": 0.00033443314846403076,
+    "ETH": 0.0013462659460809895
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.14287080496717675
+  },
+  {
+   "mode": "MOM90",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 2,
+   "net": 0.0,
+   "dd": 0.0,
+   "n": 0,
+   "pf": null,
+   "expectancy_usd": null,
+   "sharpe": null,
+   "asset_pnl_usd": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "closed": {
+    "BTC": 0,
+    "ETH": 0
+   },
+   "weights": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.06193209570752867
+  },
+  {
+   "mode": "MOM90",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 3,
+   "net": -0.05070000000000352,
+   "dd": 0.5848331543467866,
+   "n": 30,
+   "pf": 0.9448853136210458,
+   "expectancy_usd": -0.16899999999999998,
+   "sharpe": -0.03839991851500688,
+   "asset_pnl_usd": {
+    "BTC": 9.35,
+    "ETH": -14.42
+   },
+   "closed": {
+    "BTC": 11,
+    "ETH": 19
+   },
+   "weights": {
+    "BTC": 0.0005124944792215986,
+    "ETH": 0.0007162248930464306
+   },
+   "ambiguous": 0,
+   "review": true,
+   "halt": false
+  },
+  {
+   "mode": "Monthly",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 0,
+   "net": -0.3782999999999981,
+   "dd": 1.1026364364573493,
+   "n": 6,
+   "pf": 0.0,
+   "expectancy_usd": -9.851666666666667,
+   "sharpe": -0.3546206929172989,
+   "asset_pnl_usd": {
+    "BTC": -7.81,
+    "ETH": -30.02
+   },
+   "closed": {
+    "BTC": 4,
+    "ETH": 2
+   },
+   "weights": {
+    "BTC": 0.0015119252970509677,
+    "ETH": 0.0017111310482847242
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "Monthly",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 1,
+   "net": 0.537399999999999,
+   "dd": 0.4378091679938856,
+   "n": 8,
+   "pf": 2.4326846174353505,
+   "expectancy_usd": 6.7175,
+   "sharpe": 0.5286521478634884,
+   "asset_pnl_usd": {
+    "BTC": 5.61,
+    "ETH": 48.13
+   },
+   "closed": {
+    "BTC": 6,
+    "ETH": 2
+   },
+   "weights": {
+    "BTC": 0.003430234447982739,
+    "ETH": 0.002633034177867221
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.2769418024834991
+  },
+  {
+   "mode": "Monthly",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 2,
+   "net": -0.05610000000000337,
+   "dd": 0.05610000000000337,
+   "n": 1,
+   "pf": 0.0,
+   "expectancy_usd": -5.61,
+   "sharpe": -1.7956239598286936,
+   "asset_pnl_usd": {
+    "BTC": -5.61,
+    "ETH": 0.0
+   },
+   "closed": {
+    "BTC": 1,
+    "ETH": 0
+   },
+   "weights": {
+    "BTC": 5.757363181730109e-05,
+    "ETH": 0.0
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.20242408423725156
+  },
+  {
+   "mode": "Monthly",
+   "arm": "touch",
+   "mult": 1,
+   "fold": 3,
+   "net": 0.10799999999999699,
+   "dd": 1.1026364364573493,
+   "n": 16,
+   "pf": 1.1057682890999903,
+   "expectancy_usd": 0.675,
+   "sharpe": 0.049848499454882664,
+   "asset_pnl_usd": {
+    "BTC": -7.14,
+    "ETH": 17.94
+   },
+   "closed": {
+    "BTC": 12,
+    "ETH": 4
+   },
+   "weights": {
+    "BTC": 0.002308577665726079,
+    "ETH": 0.0018789581581135156
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "Monthly",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 0,
+   "net": -0.3782999999999981,
+   "dd": 1.1026364364573493,
+   "n": 6,
+   "pf": 0.0,
+   "expectancy_usd": -9.851666666666667,
+   "sharpe": -0.3546206929172989,
+   "asset_pnl_usd": {
+    "BTC": -7.81,
+    "ETH": -30.02
+   },
+   "closed": {
+    "BTC": 4,
+    "ETH": 2
+   },
+   "weights": {
+    "BTC": 0.0015119252970509677,
+    "ETH": 0.0017111310482847242
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "Monthly",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 1,
+   "net": 0.537399999999999,
+   "dd": 0.4378091679938856,
+   "n": 8,
+   "pf": 2.4326846174353505,
+   "expectancy_usd": 6.7175,
+   "sharpe": 0.5286521478634884,
+   "asset_pnl_usd": {
+    "BTC": 5.61,
+    "ETH": 48.13
+   },
+   "closed": {
+    "BTC": 6,
+    "ETH": 2
+   },
+   "weights": {
+    "BTC": 0.003430234447982739,
+    "ETH": 0.002633034177867221
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.2769418024834991
+  },
+  {
+   "mode": "Monthly",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 2,
+   "net": -0.05610000000000337,
+   "dd": 0.05610000000000337,
+   "n": 1,
+   "pf": 0.0,
+   "expectancy_usd": -5.61,
+   "sharpe": -1.7956239598286936,
+   "asset_pnl_usd": {
+    "BTC": -5.61,
+    "ETH": 0.0
+   },
+   "closed": {
+    "BTC": 1,
+    "ETH": 0
+   },
+   "weights": {
+    "BTC": 5.757363181730109e-05,
+    "ETH": 0.0
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.20242408423725156
+  },
+  {
+   "mode": "Monthly",
+   "arm": "decline",
+   "mult": 1,
+   "fold": 3,
+   "net": 0.10799999999999699,
+   "dd": 1.1026364364573493,
+   "n": 16,
+   "pf": 1.1057682890999903,
+   "expectancy_usd": 0.675,
+   "sharpe": 0.049848499454882664,
+   "asset_pnl_usd": {
+    "BTC": -7.14,
+    "ETH": 17.94
+   },
+   "closed": {
+    "BTC": 12,
+    "ETH": 4
+   },
+   "weights": {
+    "BTC": 0.002308577665726079,
+    "ETH": 0.0018789581581135156
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "V2",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 0,
+   "net": 0.4634000000000027,
+   "dd": 0.8136139321737734,
+   "n": 33,
+   "pf": 1.3681868743047831,
+   "expectancy_usd": 1.4042424242424243,
+   "sharpe": 0.32736178907323515,
+   "asset_pnl_usd": {
+    "BTC": -20.35,
+    "ETH": 66.69
+   },
+   "closed": {
+    "BTC": 17,
+    "ETH": 16
+   },
+   "weights": {
+    "BTC": 0.001787436771904851,
+    "ETH": 0.0024389152406672733
+   },
+   "ambiguous": 0,
+   "review": true,
+   "halt": false
+  },
+  {
+   "mode": "V2",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 1,
+   "net": 0.06230000000000402,
+   "dd": 0.5182734877027473,
+   "n": 29,
+   "pf": 1.0574405310713628,
+   "expectancy_usd": 0.21482758620689654,
+   "sharpe": 0.06696917420512553,
+   "asset_pnl_usd": {
+    "BTC": -5.95,
+    "ETH": 12.18
+   },
+   "closed": {
+    "BTC": 10,
+    "ETH": 19
+   },
+   "weights": {
+    "BTC": 0.0015260154890471736,
+    "ETH": 0.002430162240341105
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.3485662029283576
+  },
+  {
+   "mode": "V2",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 2,
+   "net": -0.408200000000003,
+   "dd": 0.40919590804091577,
+   "n": 10,
+   "pf": 0.0,
+   "expectancy_usd": -4.082,
+   "sharpe": -3.8259021373987205,
+   "asset_pnl_usd": {
+    "BTC": -11.51,
+    "ETH": -29.31
+   },
+   "closed": {
+    "BTC": 3,
+    "ETH": 7
+   },
+   "weights": {
+    "BTC": 0.00029210002057200455,
+    "ETH": 0.00018643712395968208
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.14453335323436622
+  },
+  {
+   "mode": "V2",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 3,
+   "net": 0.4634000000000027,
+   "dd": 0.8136139321737734,
+   "n": 33,
+   "pf": 1.3681868743047831,
+   "expectancy_usd": 1.4042424242424243,
+   "sharpe": 0.22952034340593405,
+   "asset_pnl_usd": {
+    "BTC": -20.35,
+    "ETH": 66.69
+   },
+   "closed": {
+    "BTC": 17,
+    "ETH": 16
+   },
+   "weights": {
+    "BTC": 0.0008782928258928367,
+    "ETH": 0.0011984098081164432
+   },
+   "ambiguous": 0,
+   "review": true,
+   "halt": false
+  },
+  {
+   "mode": "V2",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 0,
+   "net": 0.4634000000000027,
+   "dd": 0.8136139321737734,
+   "n": 33,
+   "pf": 1.3681868743047831,
+   "expectancy_usd": 1.4042424242424243,
+   "sharpe": 0.32736178907323515,
+   "asset_pnl_usd": {
+    "BTC": -20.35,
+    "ETH": 66.69
+   },
+   "closed": {
+    "BTC": 17,
+    "ETH": 16
+   },
+   "weights": {
+    "BTC": 0.001787436771904851,
+    "ETH": 0.0024389152406672733
+   },
+   "ambiguous": 0,
+   "review": true,
+   "halt": false
+  },
+  {
+   "mode": "V2",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 1,
+   "net": 0.06230000000000402,
+   "dd": 0.5182734877027473,
+   "n": 29,
+   "pf": 1.0574405310713628,
+   "expectancy_usd": 0.21482758620689654,
+   "sharpe": 0.06696917420512553,
+   "asset_pnl_usd": {
+    "BTC": -5.95,
+    "ETH": 12.18
+   },
+   "closed": {
+    "BTC": 10,
+    "ETH": 19
+   },
+   "weights": {
+    "BTC": 0.0015260154890471736,
+    "ETH": 0.002430162240341105
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.3485662029283576
+  },
+  {
+   "mode": "V2",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 2,
+   "net": -0.408200000000003,
+   "dd": 0.40919590804091577,
+   "n": 10,
+   "pf": 0.0,
+   "expectancy_usd": -4.082,
+   "sharpe": -3.8259021373987205,
+   "asset_pnl_usd": {
+    "BTC": -11.51,
+    "ETH": -29.31
+   },
+   "closed": {
+    "BTC": 3,
+    "ETH": 7
+   },
+   "weights": {
+    "BTC": 0.00029210002057200455,
+    "ETH": 0.00018643712395968208
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.14453335323436622
+  },
+  {
+   "mode": "V2",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 3,
+   "net": 0.4634000000000027,
+   "dd": 0.8136139321737734,
+   "n": 33,
+   "pf": 1.3681868743047831,
+   "expectancy_usd": 1.4042424242424243,
+   "sharpe": 0.22952034340593405,
+   "asset_pnl_usd": {
+    "BTC": -20.35,
+    "ETH": 66.69
+   },
+   "closed": {
+    "BTC": 17,
+    "ETH": 16
+   },
+   "weights": {
+    "BTC": 0.0008782928258928367,
+    "ETH": 0.0011984098081164432
+   },
+   "ambiguous": 0,
+   "review": true,
+   "halt": false
+  },
+  {
+   "mode": "SMA200",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 0,
+   "net": 0.007399999999990747,
+   "dd": 0.43280213991081506,
+   "n": 14,
+   "pf": 1.0158560102849796,
+   "expectancy_usd": 0.05285714285714285,
+   "sharpe": 0.012029479180687854,
+   "asset_pnl_usd": {
+    "BTC": 14.18,
+    "ETH": -13.44
+   },
+   "closed": {
+    "BTC": 7,
+    "ETH": 7
+   },
+   "weights": {
+    "BTC": 0.0009307460564956935,
+    "ETH": 0.0006947679386977145
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "SMA200",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 1,
+   "net": -0.5059000000000036,
+   "dd": 0.6800000000000028,
+   "n": 16,
+   "pf": 0.24402271368798564,
+   "expectancy_usd": -3.161875,
+   "sharpe": -1.0341522255074684,
+   "asset_pnl_usd": {
+    "BTC": -21.23,
+    "ETH": -29.36
+   },
+   "closed": {
+    "BTC": 6,
+    "ETH": 10
+   },
+   "weights": {
+    "BTC": 0.0003962329531536325,
+    "ETH": 0.0005477887285876862
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.13817692402218196
+  },
+  {
+   "mode": "SMA200",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 2,
+   "net": 0.0,
+   "dd": 0.0,
+   "n": 0,
+   "pf": null,
+   "expectancy_usd": null,
+   "sharpe": null,
+   "asset_pnl_usd": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "closed": {
+    "BTC": 0,
+    "ETH": 0
+   },
+   "weights": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.03418160871303533
+  },
+  {
+   "mode": "SMA200",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 3,
+   "net": -0.49869999999999637,
+   "dd": 1.0837979035088208,
+   "n": 30,
+   "pf": 0.5610421617815333,
+   "expectancy_usd": -1.6623333333333332,
+   "sharpe": -0.3948066845403592,
+   "asset_pnl_usd": {
+    "BTC": -7.07,
+    "ETH": -42.8
+   },
+   "closed": {
+    "BTC": 13,
+    "ETH": 17
+   },
+   "weights": {
+    "BTC": 0.000613569327310389,
+    "ETH": 0.0005573717916266279
+   },
+   "ambiguous": 0,
+   "review": true,
+   "halt": false
+  },
+  {
+   "mode": "SMA200",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 0,
+   "net": 0.007399999999990747,
+   "dd": 0.43280213991081506,
+   "n": 14,
+   "pf": 1.0158560102849796,
+   "expectancy_usd": 0.05285714285714285,
+   "sharpe": 0.012029479180687854,
+   "asset_pnl_usd": {
+    "BTC": 14.18,
+    "ETH": -13.44
+   },
+   "closed": {
+    "BTC": 7,
+    "ETH": 7
+   },
+   "weights": {
+    "BTC": 0.0009307460564956935,
+    "ETH": 0.0006947679386977145
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "SMA200",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 1,
+   "net": -0.5059000000000036,
+   "dd": 0.6800000000000028,
+   "n": 16,
+   "pf": 0.24402271368798564,
+   "expectancy_usd": -3.161875,
+   "sharpe": -1.0341522255074684,
+   "asset_pnl_usd": {
+    "BTC": -21.23,
+    "ETH": -29.36
+   },
+   "closed": {
+    "BTC": 6,
+    "ETH": 10
+   },
+   "weights": {
+    "BTC": 0.0003962329531536325,
+    "ETH": 0.0005477887285876862
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.13817692402218196
+  },
+  {
+   "mode": "SMA200",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 2,
+   "net": 0.0,
+   "dd": 0.0,
+   "n": 0,
+   "pf": null,
+   "expectancy_usd": null,
+   "sharpe": null,
+   "asset_pnl_usd": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "closed": {
+    "BTC": 0,
+    "ETH": 0
+   },
+   "weights": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.03418160871303533
+  },
+  {
+   "mode": "SMA200",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 3,
+   "net": -0.49869999999999637,
+   "dd": 1.0837979035088208,
+   "n": 30,
+   "pf": 0.5610421617815333,
+   "expectancy_usd": -1.6623333333333332,
+   "sharpe": -0.3948066845403592,
+   "asset_pnl_usd": {
+    "BTC": -7.07,
+    "ETH": -42.8
+   },
+   "closed": {
+    "BTC": 13,
+    "ETH": 17
+   },
+   "weights": {
+    "BTC": 0.000613569327310389,
+    "ETH": 0.0005573717916266279
+   },
+   "ambiguous": 0,
+   "review": true,
+   "halt": false
+  },
+  {
+   "mode": "MOM90",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 0,
+   "net": -0.027600000000005398,
+   "dd": 0.4566333019136115,
+   "n": 15,
+   "pf": 0.9449870440502293,
+   "expectancy_usd": -0.184,
+   "sharpe": -0.038164256807761615,
+   "asset_pnl_usd": {
+    "BTC": 14.18,
+    "ETH": -16.94
+   },
+   "closed": {
+    "BTC": 7,
+    "ETH": 8
+   },
+   "weights": {
+    "BTC": 0.0009307469861737411,
+    "ETH": 0.0007011044258331426
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "MOM90",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 1,
+   "net": -0.22769999999999735,
+   "dd": 0.5980230905577866,
+   "n": 18,
+   "pf": 0.6886792452830188,
+   "expectancy_usd": -1.265,
+   "sharpe": -0.3432172936156557,
+   "asset_pnl_usd": {
+    "BTC": -17.24,
+    "ETH": -5.53
+   },
+   "closed": {
+    "BTC": 5,
+    "ETH": 13
+   },
+   "weights": {
+    "BTC": 0.00033448032633653365,
+    "ETH": 0.0013464150107134589
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.13865460338369218
+  },
+  {
+   "mode": "MOM90",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 2,
+   "net": 0.0,
+   "dd": 0.0,
+   "n": 0,
+   "pf": null,
+   "expectancy_usd": null,
+   "sharpe": null,
+   "asset_pnl_usd": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "closed": {
+    "BTC": 0,
+    "ETH": 0
+   },
+   "weights": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.06442798963230967
+  },
+  {
+   "mode": "MOM90",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 3,
+   "net": -0.3498000000000001,
+   "dd": 0.7273339489919817,
+   "n": 30,
+   "pf": 0.6994070636762052,
+   "expectancy_usd": -1.166,
+   "sharpe": -0.2703010204042563,
+   "asset_pnl_usd": {
+    "BTC": -1.65,
+    "ETH": -33.33
+   },
+   "closed": {
+    "BTC": 11,
+    "ETH": 19
+   },
+   "weights": {
+    "BTC": 0.000512554723560819,
+    "ETH": 0.0007163268884668965
+   },
+   "ambiguous": 0,
+   "review": true,
+   "halt": false
+  },
+  {
+   "mode": "MOM90",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 0,
+   "net": -0.027600000000005398,
+   "dd": 0.4566333019136115,
+   "n": 15,
+   "pf": 0.9449870440502293,
+   "expectancy_usd": -0.184,
+   "sharpe": -0.038164256807761615,
+   "asset_pnl_usd": {
+    "BTC": 14.18,
+    "ETH": -16.94
+   },
+   "closed": {
+    "BTC": 7,
+    "ETH": 8
+   },
+   "weights": {
+    "BTC": 0.0009307469861737411,
+    "ETH": 0.0007011044258331426
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "MOM90",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 1,
+   "net": -0.22769999999999735,
+   "dd": 0.5980230905577866,
+   "n": 18,
+   "pf": 0.6886792452830188,
+   "expectancy_usd": -1.265,
+   "sharpe": -0.3432172936156557,
+   "asset_pnl_usd": {
+    "BTC": -17.24,
+    "ETH": -5.53
+   },
+   "closed": {
+    "BTC": 5,
+    "ETH": 13
+   },
+   "weights": {
+    "BTC": 0.00033448032633653365,
+    "ETH": 0.0013464150107134589
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.13865460338369218
+  },
+  {
+   "mode": "MOM90",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 2,
+   "net": 0.0,
+   "dd": 0.0,
+   "n": 0,
+   "pf": null,
+   "expectancy_usd": null,
+   "sharpe": null,
+   "asset_pnl_usd": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "closed": {
+    "BTC": 0,
+    "ETH": 0
+   },
+   "weights": {
+    "BTC": 0.0,
+    "ETH": 0.0
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.06442798963230967
+  },
+  {
+   "mode": "MOM90",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 3,
+   "net": -0.3498000000000001,
+   "dd": 0.7273339489919817,
+   "n": 30,
+   "pf": 0.6994070636762052,
+   "expectancy_usd": -1.166,
+   "sharpe": -0.2703010204042563,
+   "asset_pnl_usd": {
+    "BTC": -1.65,
+    "ETH": -33.33
+   },
+   "closed": {
+    "BTC": 11,
+    "ETH": 19
+   },
+   "weights": {
+    "BTC": 0.000512554723560819,
+    "ETH": 0.0007163268884668965
+   },
+   "ambiguous": 0,
+   "review": true,
+   "halt": false
+  },
+  {
+   "mode": "Monthly",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 0,
+   "net": -0.4462999999999995,
+   "dd": 1.146677362751547,
+   "n": 6,
+   "pf": 0.0,
+   "expectancy_usd": -10.798333333333332,
+   "sharpe": -0.42249279943598544,
+   "asset_pnl_usd": {
+    "BTC": -12.76,
+    "ETH": -31.87
+   },
+   "closed": {
+    "BTC": 4,
+    "ETH": 2
+   },
+   "weights": {
+    "BTC": 0.0015120813599559912,
+    "ETH": 0.0017113287932107096
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "Monthly",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 1,
+   "net": 0.4542000000000046,
+   "dd": 0.44448761034144857,
+   "n": 8,
+   "pf": 2.0989595935156062,
+   "expectancy_usd": 5.6775,
+   "sharpe": 0.4476551106260299,
+   "asset_pnl_usd": {
+    "BTC": -0.47,
+    "ETH": 45.89
+   },
+   "closed": {
+    "BTC": 6,
+    "ETH": 2
+   },
+   "weights": {
+    "BTC": 0.003430626862813551,
+    "ETH": 0.002633332000298168
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.2683806169097469
+  },
+  {
+   "mode": "Monthly",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 2,
+   "net": -0.06580000000000474,
+   "dd": 0.06580000000000474,
+   "n": 1,
+   "pf": 0.0,
+   "expectancy_usd": -6.58,
+   "sharpe": -1.7378506283778001,
+   "asset_pnl_usd": {
+    "BTC": -6.58,
+    "ETH": 0.0
+   },
+   "closed": {
+    "BTC": 1,
+    "ETH": 0
+   },
+   "weights": {
+    "BTC": 5.757931693539856e-05,
+    "ETH": 0.0
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.21103919064615617
+  },
+  {
+   "mode": "Monthly",
+   "arm": "touch",
+   "mult": 2,
+   "fold": 3,
+   "net": -0.05230000000000512,
+   "dd": 1.146677362751547,
+   "n": 16,
+   "pf": 0.9535111111111111,
+   "expectancy_usd": -0.326875,
+   "sharpe": -0.020947048747285757,
+   "asset_pnl_usd": {
+    "BTC": -19.06,
+    "ETH": 13.83
+   },
+   "closed": {
+    "BTC": 12,
+    "ETH": 4
+   },
+   "weights": {
+    "BTC": 0.0023088303706785118,
+    "ETH": 0.0018791724084928803
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "Monthly",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 0,
+   "net": -0.4462999999999995,
+   "dd": 1.146677362751547,
+   "n": 6,
+   "pf": 0.0,
+   "expectancy_usd": -10.798333333333332,
+   "sharpe": -0.42249279943598544,
+   "asset_pnl_usd": {
+    "BTC": -12.76,
+    "ETH": -31.87
+   },
+   "closed": {
+    "BTC": 4,
+    "ETH": 2
+   },
+   "weights": {
+    "BTC": 0.0015120813599559912,
+    "ETH": 0.0017113287932107096
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  },
+  {
+   "mode": "Monthly",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 1,
+   "net": 0.4542000000000046,
+   "dd": 0.44448761034144857,
+   "n": 8,
+   "pf": 2.0989595935156062,
+   "expectancy_usd": 5.6775,
+   "sharpe": 0.4476551106260299,
+   "asset_pnl_usd": {
+    "BTC": -0.47,
+    "ETH": 45.89
+   },
+   "closed": {
+    "BTC": 6,
+    "ETH": 2
+   },
+   "weights": {
+    "BTC": 0.003430626862813551,
+    "ETH": 0.002633332000298168
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": 0.2683806169097469
+  },
+  {
+   "mode": "Monthly",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 2,
+   "net": -0.06580000000000474,
+   "dd": 0.06580000000000474,
+   "n": 1,
+   "pf": 0.0,
+   "expectancy_usd": -6.58,
+   "sharpe": -1.7378506283778001,
+   "asset_pnl_usd": {
+    "BTC": -6.58,
+    "ETH": 0.0
+   },
+   "closed": {
+    "BTC": 1,
+    "ETH": 0
+   },
+   "weights": {
+    "BTC": 5.757931693539856e-05,
+    "ETH": 0.0
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false,
+   "passive_pct": -0.21103919064615617
+  },
+  {
+   "mode": "Monthly",
+   "arm": "decline",
+   "mult": 2,
+   "fold": 3,
+   "net": -0.05230000000000512,
+   "dd": 1.146677362751547,
+   "n": 16,
+   "pf": 0.9535111111111111,
+   "expectancy_usd": -0.326875,
+   "sharpe": -0.020947048747285757,
+   "asset_pnl_usd": {
+    "BTC": -19.06,
+    "ETH": 13.83
+   },
+   "closed": {
+    "BTC": 12,
+    "ETH": 4
+   },
+   "weights": {
+    "BTC": 0.0023088303706785118,
+    "ETH": 0.0018791724084928803
+   },
+   "ambiguous": 0,
+   "review": false,
+   "halt": false
+  }
+ ],
+ "industry_cagr_dd": [
+  [
+   1990,
+   0.001,
+   "rotation",
+   22.439643890321626,
+   18.249445227487104
+  ],
+  [
+   1990,
+   0.001,
+   "equal",
+   16.56977610486161,
+   16.084241283534972
+  ],
+  [
+   1990,
+   0.005,
+   "rotation",
+   18.179891124240257,
+   21.473909702363216
+  ],
+  [
+   1990,
+   0.005,
+   "equal",
+   16.34660238056029,
+   16.133021939000024
+  ],
+  [
+   2000,
+   0.001,
+   "rotation",
+   2.5491404456552402,
+   38.40533577532217
+  ],
+  [
+   2000,
+   0.001,
+   "equal",
+   2.8723103086642388,
+   48.087681445581424
+  ],
+  [
+   2000,
+   0.005,
+   "rotation",
+   0.3454645735891493,
+   38.78946865321841
+  ],
+  [
+   2000,
+   0.005,
+   "equal",
+   2.6532511822080496,
+   48.19043456482197
+  ],
+  [
+   2010,
+   0.001,
+   "rotation",
+   15.201453589965697,
+   25.87690679032757
+  ],
+  [
+   2010,
+   0.001,
+   "equal",
+   12.731943382048572,
+   16.64606776200104
+  ],
+  [
+   2010,
+   0.005,
+   "rotation",
+   12.544041489258007,
+   25.87690679032758
+  ],
+  [
+   2010,
+   0.005,
+   "equal",
+   12.536695341917437,
+   16.678799441293123
+  ]
+ ]
+}

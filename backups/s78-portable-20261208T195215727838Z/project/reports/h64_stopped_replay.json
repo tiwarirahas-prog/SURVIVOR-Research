@@ -1,0 +1,82 @@
+{
+  "four_hour": {
+    "continuous": {
+      "net_pct": -0.07460000000000244,
+      "dd_pct": 0.152923843925723,
+      "grid_dd_pct": 0.152923843925723,
+      "events": {
+        "fills": 30,
+        "scheduled_exits": 25,
+        "stops": 5
+      },
+      "review_by_utc": "2021-02-11T12:00:00+00:00",
+      "halt": false
+    },
+    "independent": {
+      "episodes": 4076,
+      "mean_net_bp": -0.3890039254170755,
+      "worst_dd_pct": 0.15600000000000058,
+      "worst_grid_dd_pct": 0.15600000000000058,
+      "events": {
+        "fills": 1738,
+        "scheduled_exits": 1499,
+        "stops": 239
+      }
+    }
+  },
+  "touch_stop": {
+    "continuous": {
+      "net_pct": -0.32520000000000326,
+      "dd_pct": 0.4119967040263628,
+      "grid_dd_pct": 0.39120000000000266,
+      "events": {
+        "fills": 31,
+        "stops": 21,
+        "scheduled_exits": 9,
+        "ambiguous": 4,
+        "risk_exits": 1
+      },
+      "review_by_utc": "2021-01-21T12:00:00+00:00",
+      "halt": false
+    },
+    "independent": {
+      "episodes": 4076,
+      "mean_net_bp": -1.0983316977428852,
+      "worst_dd_pct": 0.12372057139317105,
+      "worst_grid_dd_pct": 0.12262262512354738,
+      "events": {
+        "fills": 4608,
+        "stops": 1160,
+        "scheduled_exits": 3448,
+        "ambiguous": 160
+      }
+    }
+  },
+  "decline_ambiguous": {
+    "continuous": {
+      "net_pct": -0.19259999999999833,
+      "dd_pct": 0.23729810161519094,
+      "grid_dd_pct": 0.22512660872555657,
+      "events": {
+        "fills": 30,
+        "stops": 19,
+        "scheduled_exits": 11,
+        "ambiguous": 6
+      },
+      "review_by_utc": "2021-01-20T12:00:00+00:00",
+      "halt": false
+    },
+    "independent": {
+      "episodes": 4076,
+      "mean_net_bp": -0.9813542688910697,
+      "worst_dd_pct": 0.12372057139317105,
+      "worst_grid_dd_pct": 0.12262262512354738,
+      "events": {
+        "fills": 4448,
+        "stops": 1000,
+        "scheduled_exits": 3448,
+        "ambiguous": 160
+      }
+    }
+  }
+}

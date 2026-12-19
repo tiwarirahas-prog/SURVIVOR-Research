@@ -1,0 +1,45 @@
+{
+  "study": "s72_batch",
+  "hypothesis": "Simple trend versus fixed expected-return ranking, probability ranking and trend-gated ranking. See S72 preregistration.",
+  "assets": [
+    "SPY",
+    "IEF",
+    "DBC"
+  ],
+  "period_months": 1,
+  "blocks": [
+    [
+      2010,
+      2019
+    ],
+    [
+      2020,
+      2026
+    ]
+  ],
+  "costs": [
+    0.005,
+    0.01
+  ],
+  "min_training_periods": 24,
+  "max_seconds": 45,
+  "economic_hurdle_bp": 25,
+  "candidates": [
+    {
+      "name": "trend",
+      "family": "trend"
+    },
+    {
+      "name": "ridge",
+      "family": "ridge"
+    },
+    {
+      "name": "logistic",
+      "family": "logistic"
+    },
+    {
+      "name": "hybrid",
+      "family": "hybrid"
+    }
+  ]
+}

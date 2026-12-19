@@ -1,0 +1,33 @@
+{
+  "assets": {
+    "BTC": {
+      "reserved": 12226,
+      "four_hour_fills": 2580,
+      "touch_without_fill": 3985,
+      "hour_close_eligible_without_fill": 1570,
+      "limit_and_stop_in_same_hour": 394,
+      "endpoint_stop": 326,
+      "hour_close_stop_missed": 109,
+      "low_stop_missed": 410
+    },
+    "ETH": {
+      "reserved": 12226,
+      "four_hour_fills": 2845,
+      "touch_without_fill": 4850,
+      "hour_close_eligible_without_fill": 2007,
+      "limit_and_stop_in_same_hour": 736,
+      "endpoint_stop": 462,
+      "hour_close_stop_missed": 171,
+      "low_stop_missed": 569
+    }
+  },
+  "portfolio": {
+    "invested_windows": 3685,
+    "hourly_dd_exceeds_endpoint": 2790,
+    "max_hidden_dd_bp": 7.86,
+    "max_hour_close_dd_bp": 26.01,
+    "max_joint_low_stress_dd_bp": 35.882,
+    "hourly_daily_trigger": 0,
+    "hourly_peak_trigger": 0
+  }
+}

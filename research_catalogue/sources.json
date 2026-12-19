@@ -1,0 +1,8 @@
+{
+  "enabled": [
+    "bis",
+    "crossref-crypto",
+    "freqtrade"
+  ],
+  "items_per_source": 5
+}

@@ -1,0 +1,34 @@
+{
+  "full": {
+    "annual_relative_pct": 1.352340382102647,
+    "interval": [
+      -0.32893874632641,
+      3.165295311125792
+    ],
+    "positive_years": 10
+  },
+  "SPY": {
+    "annual_relative_pct": 0.6811740797358069,
+    "interval": [
+      -0.5313313936651273,
+      1.9828256241734792
+    ],
+    "positive_years": 7
+  },
+  "IEF": {
+    "annual_relative_pct": 1.0151054435928655,
+    "interval": [
+      0.11724537397503022,
+      2.0588986526182214
+    ],
+    "positive_years": 11
+  },
+  "DBC": {
+    "annual_relative_pct": 0.31519407374461283,
+    "interval": [
+      -0.8821568532541851,
+      1.7584310688549105
+    ],
+    "positive_years": 7
+  }
+}
